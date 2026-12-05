@@ -1,0 +1,107 @@
+Where to look things up, fix mistakes and get your numbers out of the game. These tools work in both Guild Mode and Community Teams, and show whichever one you're viewing.
+
+## Loot History
+
+Every awarded item: who got it, what it cost, and the boss and zone.
+
+![The loot history tab](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/Loot%20History%20Window.png)
+
+Use the filters at the top to narrow the list by player or item, or by zone and boss. **Deleted Entries** shows what has been removed, and **No Filter** brings everything back. **Shift+Click** links an item in chat and **Alt+Click** links the whole line. Hover an item to see its tooltip.
+
+### Fixing a loot entry
+
+Officers can right-click an entry.
+
+- **Edit Entry** reopens the award confirmation. To give the item to someone else, select that one player in the roster first, then right-click the entry and choose **Edit Entry**. With nobody selected, you can correct the cost for the original winner.
+- **Delete Entry** removes it and refunds the DKP.
+
+**Example:** the wrong "Tom" got the ring. Select the right one in the roster, right-click the ring in Loot History, choose **Edit Entry** and confirm.
+
+In Community Teams, deleting entries is for the Leader and Co-Leaders.
+
+## DKP History
+
+Every bonus, adjustment and decay.
+
+![The DKP history tab](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/DKP%20History.png)
+
+Filter by player or by reason (including boss kill bonuses and other reasons), or pick **Deleted Entries** to see what's been removed.
+
+To undo an entry, an officer right-clicks it and chooses **Delete DKP Entry**. The DKP is refunded or removed for every player on that entry. Read the confirmation: deleting a raid-wide bonus changes everyone who received it.
+
+**Example:** you paid the on-time bonus twice. Right-click one of the two entries, delete it, and the extra points come back off.
+
+> **[Screenshot Needed: `dkp-history-right-click-delete`]** — *The DKP History tab with the right-click menu open on an entry, showing Delete DKP Entry.*
+
+## Pricing
+
+The **Pricing** tab lists saved item prices and how many times each item has been disenchanted. Click a column header to sort.
+
+![The item price list](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/Price%20Listing.png)
+
+The count goes up when an officer clicks **DE** in the bidding window. If **Decrease Disenchant Value** is ticked on the **Options** tab, an item that has been disenchanted 3 times has its value halved on later disenchants, down to a minimum of 5 DKP. Setting custom prices is covered in [Bidding and Loot](Bidding-and-Loot).
+
+## Filtering the roster
+
+![The roster with the filters panel](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/Roster%20Window.png)
+
+| Tool | What it does |
+|---|---|
+| **Search** | Matches name, class, spec, rank or role |
+| Class checkboxes | Show only the classes you want, or **All Classes** |
+| **In Party/Raid** | Only people in your group |
+| **Online** | Only people who are online |
+| **Not In Raid** | Only people who aren't in your raid |
+| **Standby** (Community Teams) | Only standby players |
+| **!bid only** (Community Teams) | Only players who bid by chat |
+| **Class Distribution** | A bar chart of the classes on your roster, under the filters |
+
+In Guild Mode, see the bench by right-clicking the roster and choosing **Manage Standby List**, then **View Standby List**.
+
+> **[Screenshot Needed: `filters-tab-class-distribution`]** — *The Filters tab showing the class checkboxes, the group and online filters and the class distribution chart.*
+
+### Changing the middle column
+
+The dropdown in the middle column header switches between **Class**, **Spec**, **Rank**, **Role** and **Version** (the addon version each player has).
+
+Hover a player to see more, including recent history and lifetime DKP earned and spent. **Tooltip History Count** on the **Options** tab sets how many recent entries are listed.
+
+## Display options
+
+On the **Options** tab:
+
+| Setting | What it does |
+|---|---|
+| **Main GUI Size** | Scales the window from 50% to 200% |
+| **Timer Size** and **Move Bid Timer** | Resize and place the countdown bar |
+| **Tooltip History Count** | Number of recent entries in tooltips |
+| **Loot History Limit** and **DKP History Limit** | Maximum history entries stored |
+| **Auto Open Bid Window** | Opens your bid window when an auction starts |
+| **Suppress Addon Notifications** | Quiets the addon's notifications |
+| **Suppress Automatic Whispers** | Hides automatic bidding whispers |
+
+Click **Save Settings** after making changes. If a window ends up off screen, type `/dkp reset`.
+
+## Minimap button
+
+- **Click** to open or close the main window.
+- **Drag** to move the button.
+- **Right-click** when a dot is showing to see Community Team prompts waiting for you.
+
+## Exporting your data
+
+Type `/dkp export`. It exports what you're currently viewing, and for a Community Team the window shows the team name.
+
+1. Choose a format.
+2. Click **1) Generate DKP Table**, **2) Generate DKP History** or **3) Generate Loot History**.
+3. Click **Select All**, press **Ctrl+C** and paste it into a text file or spreadsheet.
+
+| Format | Good for |
+|---|---|
+| **HTML** | A web page. Generate all three in order and paste them one after another into one file |
+| **CSV** | Spreadsheets and tools that read comma-separated data |
+| **XML** | Websites or programs built to read XML |
+
+Large histories can freeze the screen for a few seconds, so don't export mid-pull. HTML history and loot exports are limited to the most recent 200 entries each.
+
+> **[Screenshot Needed: `export-window`]** — *The Export DKP window with a format selected, the three generate buttons and some sample output.*
