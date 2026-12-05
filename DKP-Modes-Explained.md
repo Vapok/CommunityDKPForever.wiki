@@ -119,6 +119,8 @@ The **Zero Sum Bank** window opens beside the Officer Bidding Window. It shows t
 
 Outside a raid the confirmation tells you how many players will be paid, so read it before clicking **Yes**. If you join or leave a raid while it's open, nothing is paid and you need to click **Distribute DKP** again.
 
+On a Community Team, let one officer pay out a given bank. Two officers paying out the same bank can leave duplicate DKP on the roster, so agree on who does it before the raid ends.
+
 In a raid, the **Online Only** and **In Same Zone** options also limit who gets a share.
 
 ## Other settings on the Modes tab
