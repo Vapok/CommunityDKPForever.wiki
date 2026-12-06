@@ -104,4 +104,4 @@ Type `/dkp export`. It exports what you're currently viewing, and for a Communit
 
 Large histories can freeze the screen for a few seconds, so don't export mid-pull. HTML history and loot exports are limited to the most recent 200 entries each.
 
-**What you'll see:** the **Export DKP** window has a format dropdown at the top, the three generate buttons under it, and a big text box below. Click a generate button and the text box fills with the output. Use **Select All** to highlight it, then copy.
+**What you'll see:** the **Export DKP** window has a format dropdown at the top and a big text box in the middle. Along the bottom are **Select All** on the left and the three generate buttons on the right, numbered 1 to 3. Click a generate button and the text box fills with the output. Use **Select All** to highlight it, then copy.

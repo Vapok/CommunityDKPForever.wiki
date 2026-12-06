@@ -106,7 +106,7 @@ The **Zero Sum Bank** window opens beside the Officer Bidding Window. It shows t
 
 **Inflation**, on the **Modes** tab, adds a flat amount on top of every share. With a bank of 100, 20 players and an Inflation of 2, each gets 7. Leave it at 0 for a true zero sum.
 
-**What you'll see:** the current **Balance** sits at the top. Under it is the list of items that were banked, then the **Include Standby** checkbox and the **Distribute DKP** button at the bottom.
+**What you'll see:** the top section holds the current **Balance** box, with the **Include Standby** checkbox right beside it, and the **Distribute DKP** button underneath. Below that is the **Loot Banked** list of items that were banked.
 
 ### Guild Mode and Community Teams pay out differently
 

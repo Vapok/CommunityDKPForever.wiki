@@ -85,7 +85,7 @@ Confirmation boxes name the team and say **(Community Team)**. Read them before 
 
 Prompts wait while you're in combat. Ones you don't answer move to a waiting list: a dot appears on the minimap button, and right-clicking it shows **Waiting for you**. Hit **Never** by mistake? Use **Undo**, or unblock the leader later on the **Options** tab.
 
-**What you'll see:** when you land in a team's raid, a prompt appears with the team name and the leader's name, plus three buttons. **Join** puts you on the team. **Not Now** closes it and lets it ask again later. **Never** stops prompts from that leader until you unblock them.
+**What you'll see:** when you land in a team's raid, a prompt appears with the team name and the leader's name, plus three buttons. **Join** puts you on the team. **Not Now** closes it and lets it ask again later. **Never for** that leader's name stops prompts from them until you unblock them.
 
 ## Guild chat is never used
 

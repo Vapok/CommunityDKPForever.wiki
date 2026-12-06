@@ -64,7 +64,7 @@ Other officers can look, but only the Leader decides. Nothing in the list counts
 
 **Example:** you remove an officer on Monday. On Sunday night, before hearing about it, they had run a side group and awarded two items. If those changes are held, check with your raiders, approve the real awards and discard anything that shouldn't count.
 
-**What you'll see:** the review window is a list with one row per held change, so you can scan it like a short history. Along the bottom are the **Approve** and **Discard** buttons. Click a row, or several, to pick which changes the buttons apply to, or use the **All** versions to deal with the whole list at once.
+**What you'll see:** the review window is a list with one row per held change, so you can scan it like a short history. Along the bottom are four buttons: **Approve Selected**, **Discard Selected**, **Approve All** and **Discard All**. Click a row, or several, to pick which changes the Selected buttons apply to, or use the All buttons to deal with the whole list at once.
 
 ## If something looks wrong
 
