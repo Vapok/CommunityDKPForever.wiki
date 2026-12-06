@@ -80,7 +80,11 @@ If you're told you aren't listed in the DKP table, you're not on the roster yet.
 1. Whisper `!dkp` to the officer to get your roll range.
 2. When bidding opens, `/random` with that range, for example `/random 1-250`.
 
-A roll can't be cancelled.
+A roll can't be cancelled, and only your first roll counts. If you roll outside your range, you get a whisper with the right numbers. If you whisper `!bid` during a roll auction, the reply tells you to use `/random` with your range.
+
+If you tie for the highest roll, your row turns gold in the bid window. The officer will tell you how the tie gets settled.
+
+Roll auctions also run in Zero Sum. The highest roll wins, only the winner pays, and everyone else keeps their DKP.
 
 Bidding is paused during boss fights. Wait until the fight is over.
 

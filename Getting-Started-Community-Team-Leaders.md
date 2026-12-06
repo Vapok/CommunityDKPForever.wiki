@@ -100,6 +100,8 @@ If someone in the group who isn't on the roster sends `!bid`, officers are asked
 
 ### Zero Sum teams
 
+Under **Manage Team**, then **DKP Rules**, Zero Sum has three Bid Methods: **Minimum Bid**, **Static** and **Roll**. With **Roll**, raiders `/random`, the highest roll wins, and only the winner pays the item's flat price into the bank. Roll Settings work the same as in Guild Mode (see [DKP Modes Explained](DKP-Modes-Explained)). Changing the DKP mode doesn't need a `/reload`.
+
 You can pay out the Zero Sum bank in a raid, and also when you aren't in one. Outside a raid it goes to your **active** roster. Tick **Include Standby** to include the bench. Have just one officer pay out a given bank.
 
 ## Next

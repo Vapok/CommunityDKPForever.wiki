@@ -50,6 +50,10 @@ There's no button to generate a new code, and renaming the team doesn't change i
 
 A player who is already on the roster is let in automatically when an officer is online.
 
+## DKP Rules and Zero Sum Roll
+
+The Leader sets the team's DKP rules on **Manage Team**, then **DKP Rules**. If you pick **Zero Sum**, choose a Bid Method: **Minimum Bid**, **Static** or **Roll**. With **Roll**, raiders `/random`, the highest roll wins, and only the winner pays the item's flat price into the Zero Sum Bank. The Roll Settings (**Minimum Roll**, **Maximum Roll**, **Use Percentage for Rolls** and **Add to Max Roll**) are explained in [DKP Modes Explained](DKP-Modes-Explained). You can change the DKP mode or switch between teams and Guild Mode without a `/reload`.
+
 ## Appointing and removing officers
 
 Only the Leader can do this.

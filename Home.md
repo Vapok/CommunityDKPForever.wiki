@@ -1,5 +1,4 @@
-CommunityDKP Forever is a DKP addon for **World of Warcraft: Forever**. It keeps track of everyone's points, runs loot bids, records who got what, and hands out DKP for showing up and killing bosses. These pages describe version 1.1.0.
-
+CommunityDKP Forever is a DKP addon for **World of Warcraft: Forever**. It keeps track of everyone's points, runs loot bids, records who got what, and hands out DKP for showing up and killing bosses.
 ![The main window with the DKP roster and filters](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/Roster%20Window.png)
 
 ## Two ways to use it

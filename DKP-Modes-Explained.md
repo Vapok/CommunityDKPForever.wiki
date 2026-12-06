@@ -11,6 +11,8 @@ CommunityDKP Forever has four DKP systems. They differ in how an item gets its p
 | **Roll Based Bidding** | Groups that want some luck, with DKP still counting | A new player can still beat a veteran on a lucky roll |
 | **Zero Sum** | Keeping the total amount of DKP from ballooning | A bit more bookkeeping, since you have to pay out the bank |
 
+Zero Sum can also run with rolls, so you get the luck of Roll Based Bidding and the recycled points of Zero Sum together. See **Zero Sum with Roll** below.
+
 If you're unsure, **Minimum Bid Values** is the familiar choice. If your raids run short on time, try **Static Item Values**.
 
 Whichever mode you use, the officer running loot picks the winner and can change the cost before awarding. [Bidding and Loot](Bidding-and-Loot) covers the windows and commands.
@@ -65,14 +67,18 @@ Prices come from your slot defaults, or from a custom price saved for that one i
 
 ## Roll Based Bidding
 
-Players use `/random`, and the range they're allowed to roll depends on your settings. The roll settings are:
+Players use `/random`, and the range they're allowed to roll depends on your settings. Open `/dkp modes` and look at **Roll Settings**. Roll Based Bidding and Zero Sum with the Roll bid method share the same settings.
 
 | Setting | What it does |
 |---|---|
 | **Minimum Roll** | The bottom of the range |
-| **Maximum Roll** | The top of the range. Leave it blank (0) to use each player's own DKP |
-| **Add to Max Roll** | Extra added to the top of everyone's range |
+| **Maximum Roll** | The top of the range. `0` scales each player's top roll to their current DKP. A number above 0 gives everyone the same fixed top |
 | **Use Percentage for Rolls** | Treats the two numbers as percentages of the player's DKP |
+| **Add to Max Roll** | A flat bonus added to the top of each player's range, so a player at 0 or below still gets a playable roll. The range never drops below 1-1 |
+
+When **Maximum Roll** is above 0, a short grey note appears in the window: rolls ignore DKP balance because the maximum is fixed. **Use Percentage for Rolls** and **Add to Max Roll** only do anything while **Maximum Roll** is 0.
+
+The **Roll Sub Mode** dropdown has two choices. **Default** uses the Roll Settings described here. **Ni Karma** is an old preset kept so setups carried over from classic CommunityDKP still load. Its "Max Karma to add" value is saved, but it doesn't change how rolls are resolved, so pick **Default** unless you have a reason not to.
 
 **Examples:**
 
@@ -84,15 +90,35 @@ Players use `/random`, and the range they're allowed to roll depends on your set
 
 **Cost:** the item has a price (a number or a percent) that the winner pays. Without **Sub Zero Bidding**, a roll from someone who can't afford a number price is refused.
 
-**Ties:** the addon doesn't break them for you. Decide your rule before the raid. A simple one is to clear the window, start again and have only the tied players roll. The officer can also remove a roll that shouldn't count by right-clicking it.
+**Duplicates:** only a player's first roll counts. Extra rolls are ignored.
+
+**Ties:** when two or more players tie for the highest roll, their rows turn **gold** in both the Officer Bidding Window and the Player Bidding Window. The person running the auction also gets a chat line in their own chat window naming the tied players and the roll. The addon doesn't break the tie for you. Decide your rule before the raid. A simple one is to clear the window, start again and have only the tied players roll. The officer can also remove a roll that shouldn't count by right-clicking it, or just award the item to one of the tied players.
+
+[Bidding and Loot](Bidding-and-Loot) shows what the roll windows look like.
 
 ## Zero Sum
 
 When someone buys an item, the DKP they pay goes into the **Zero Sum Bank**. Later you split the bank back among the group. Points move from the buyers to everyone, and the buyer gets a share too.
 
-**Zero Sum Item Costs** sets how items are priced: **Static** (fixed price, players say they want it) or **Minimum Bid** (players bid, as above).
+**Zero Sum Item Costs** sets the **Bid Method**, which has three choices:
+
+- **Static:** fixed price, players say they want it.
+- **Minimum Bid:** players bid, as above.
+- **Roll:** players `/random` and the highest roll wins. See below.
+
+Guild officers pick this in `/dkp modes`. On a Community Team, the Leader picks it under **Manage Team**, then **DKP Rules**.
 
 **Example:** in a 20-player raid, Uther pays 100 for a sword. The bank holds 100. When you distribute it, all 20 players get 5, including Uther.
+
+### Zero Sum with Roll
+
+With the **Roll** bid method, everyone who wants the item uses `/random` and the **highest roll wins**. The roll range comes from the **Roll Settings** described under Roll Based Bidding, including **Add to Max Roll** so players at 0 or negative DKP can still take part.
+
+Only the winner pays. The cost is the item's preset flat price, taken from your slot defaults or the Price List. That DKP goes into the **Zero Sum Bank**, and you pay the bank out to the raid as usual. Everyone who rolled and lost pays nothing.
+
+**Example:** a sword has a flat price of 100. Five players roll, and Uther's 87 is the highest. Uther pays 100 into the bank. The other four pay nothing. When you distribute the bank in a 20-player raid, everyone gets 5.
+
+Ties show in gold and the auctioneer gets a chat notice, the same as in Roll Based Bidding.
 
 Set **DKP Rounding** to one or two decimal places. With whole numbers, rounding can create or lose a few points on each payout.
 
@@ -130,4 +156,6 @@ In a raid, the **Online Only** and **In Same Zone** options also limit who gets 
 - **Anti Snipe:** adds this many seconds to the bid timer when a bid arrives in the last 10 seconds. 0 turns it off.
 - **Command Channels:** where `!bid` and `!dkp` are accepted. Replies are always whispers.
 
-After changing the mode, `/reload`. Guild officers should then share the settings with **Broadcast Settings** (see [Guild Mode Management](Guild-Mode-Management)).
+You don't need to `/reload` after changing the mode. The bidding window updates by itself, and the same goes for switching between Guild Mode and Community Teams.
+
+In Guild Mode, click **Save Settings**, then **Broadcast Settings** after you change any Roll or Zero Sum settings, so every officer and raider uses the same rules (see [Guild Mode Management](Guild-Mode-Management)).

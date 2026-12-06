@@ -40,7 +40,7 @@ These are different from Community Teams, which are separate groups any player c
 
 Open `/dkp modes`, make your changes and click **Broadcast Settings**. This sends the DKP mode and rules, item values and bonus values (the ones on the **Options** tab) so everyone runs loot the same way.
 
-Broadcast again after changing the mode, prices or bonuses. Settings and DKP tables are shared separately, so this button doesn't send anyone's points.
+Click **Save Settings** first, then **Broadcast Settings**. Broadcast again after changing the mode, prices, bonuses, or any Roll or Zero Sum Roll setting, so officers and raiders stay in sync. Settings and DKP tables are shared separately, so this button doesn't send anyone's points.
 
 ![DKP Modes window showing the Broadcast Settings button at the bottom](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/dkp-modes-broadcast-settings.png)
 

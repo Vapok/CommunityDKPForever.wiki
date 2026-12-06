@@ -15,9 +15,9 @@ Type `/dkp modes` and pick your mode on the **Modes** tab.
 | **Minimum Bid Values** | Items have a starting price and players bid up from there. | A chest starts at 70. Two players bid 80 and 95, and you pick the winner. |
 | **Static Item Values** | Every item has a set price. Players say they want it. | A ring costs 40. Three players type `!bid`, and you choose who gets it. |
 | **Roll Based Bidding** | Players `/random` in a range you set up, which can be tied to their DKP. | If you base the top of the range on DKP, a player with 300 rolls 1-300 and one with 100 rolls 1-100. |
-| **Zero Sum** | DKP spent on an item goes into a bank that you split among the raid. | Someone pays 100 for a weapon, and that 100 is shared out afterwards. |
+| **Zero Sum** | DKP spent on an item goes into a bank that you split among the raid. Items can use a fixed price, bids or rolls. | Someone pays 100 for a weapon, and that 100 is shared out afterwards. With the Roll bid method, the highest roll wins and only the winner pays. |
 
-On the same tab, **Command Channels** controls where chat commands are accepted (whisper, raid, guild). Look through the other rules too, then `/reload` after changing your mode.
+On the same tab, **Command Channels** controls where chat commands are accepted (whisper, raid, guild). Look through the other rules too, then click **Save Settings**. You don't need a `/reload` after changing your mode.
 
 ## Step 2: Set your default values
 
@@ -32,7 +32,7 @@ Click **Save Settings**.
 
 ## Step 3: Share the settings
 
-Open `/dkp modes` again and click **Broadcast Settings**. This sends your mode, rules and values out so everyone runs loot the same way. Do this while your officers are online, and again whenever you change something important.
+Open `/dkp modes` again and click **Broadcast Settings**. This sends your mode, rules and values out so everyone runs loot the same way. Do this while your officers are online, and again whenever you change something important. That includes any Roll or Zero Sum Roll settings, so officers and raiders see the same ranges.
 
 ## Step 4: Add your raiders
 

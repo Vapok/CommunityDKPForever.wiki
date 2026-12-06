@@ -43,6 +43,19 @@ If you change an item's minimum or maximum from the slot default, the addon reme
 
 **Example:** your default for weapons is 50, but you want a particular raid weapon to start at 150. Type 150 the first time it drops, and it starts at 150 next week too.
 
+### Roll auctions
+
+In Roll Based Bidding and in Zero Sum with the Roll bid method, raiders use `/random` instead of typing a bid.
+
+In the Officer Bidding Window, each row shows the player's **Player Roll** (the number they rolled) and their **Expected Roll** range. Rows sort with the highest roll on top. The Player Bidding Window shows the **Roll** and the **Cost** of the item.
+
+- Only a player's first roll counts. Duplicate rolls are ignored.
+- A roll outside the player's allowed range is refused, and the player gets a whisper with the range they should use.
+- If a player whispers `!bid` during a roll auction, they get a reply telling them to use `/random <min> <max>` with their own range. `!bid cancel` gets a reply saying rolls can't be cancelled. Not rolling is passing.
+- When several players tie for the highest roll, their rows turn **gold** in both windows. You also get a chat line, visible only to you, naming the tied players. Re-roll between them or award the item yourself.
+
+In Zero Sum Roll, the winner pays the item's flat price into the Zero Sum Bank and everyone else pays nothing. See [DKP Modes Explained](DKP-Modes-Explained) for the roll settings.
+
 ### Disenchanting
 
 If nobody wants an item, click **DE** in the Officer Bidding Window. No DKP is charged. The addon announces that the item had no bids and will be disenchanted, and counts how many times that item has been disenchanted. You can't do this during a boss fight.
@@ -83,7 +96,7 @@ PUGs and friends can take part with chat. Whisper the officer running loot, or u
 | Type | What it does |
 |---|---|
 | `!bid 50` | Bid 50 DKP |
-| `!bid` | Fixed prices: say you want the item |
+| `!bid` | Fixed prices: say you want the item. In a roll auction you get a whisper telling you to use `/random` |
 | `!bid cancel` | Take your bid back (rolls can't be cancelled) |
 | `!dkp` | Get your DKP, plus your roll range in roll-based setups |
 | `/random 1-250` | Roll, using your own range |

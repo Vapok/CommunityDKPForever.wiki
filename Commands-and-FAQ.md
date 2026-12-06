@@ -28,7 +28,7 @@ These work without the addon. Whisper the officer running loot unless noted.
 |---|---|
 | `!bid 50` | Bid 50 DKP |
 | `!bid` | Fixed prices: say you want the item |
-| `!bid cancel` | Take your bid back (rolls can't be cancelled) |
+| `!bid cancel` | Take your bid back (rolls can't be cancelled; in a roll auction you get a whisper saying so) |
 | `!dkp` | Your DKP, plus your roll range in roll-based setups |
 | `!dkp First Last` | Another player's DKP (a Community Team can turn this off) |
 | `!standby` | Opt in to standby after a boss kill (2 minutes) |
@@ -99,6 +99,18 @@ Usually they aren't on the roster, bidding isn't running, the bid is too low or 
 ### Why does my Community Team never say anything in Guild chat?
 
 On purpose. A team can include people from other guilds or none, and its loot isn't your guild's business. Everything goes to raid chat, raid warnings, party chat or whispers.
+
+### Do I need to /reload after changing the DKP mode?
+
+No. Changing the DKP mode, or switching between Guild Mode and Community Teams, updates the bidding window right away.
+
+### How does Zero Sum with rolls work?
+
+Set Zero Sum's Bid Method to **Roll**. Raiders `/random`, the highest roll wins, and only the winner pays the item's flat price into the Zero Sum Bank. Everyone else pays nothing. See [DKP Modes Explained](DKP-Modes-Explained).
+
+### What happens if two players tie for the top roll?
+
+Their rows turn gold in the bidding windows, and the person running the auction gets a chat notice naming them. The addon doesn't pick for you, so re-roll between them or award the item.
 
 ### Can I pay out the Zero Sum bank when we're not in a raid?
 
