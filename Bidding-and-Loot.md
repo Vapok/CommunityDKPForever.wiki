@@ -55,7 +55,7 @@ Starting bids puts a countdown bar on screen for the raid. If **Anti Snipe** is 
 
 Community Teams use the same bidding window. It shows which team the auction belongs to, so check that before you start. Who can run loot depends on team roles: the Leader, Co-Leaders and Master Looters. If someone in your group tries to bid and isn't on the roster, the window lets you know.
 
-> **[Screenshot Needed: `community-team-bidding-window`]** — *The Officer Bidding Window during a Community Team auction, showing the team name, the accent color and a few bids.*
+![The Bidding window during a Community Team auction, with the team name shown in the top corner](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/community-team-bidding-window.png)
 
 ## For raiders
 

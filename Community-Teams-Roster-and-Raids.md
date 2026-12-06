@@ -14,7 +14,7 @@ In the **Add Player** pop-up, the button reads **Add to Standby** or **Add**, de
 
 **Example:** eight regulars are in your raid, so you click **Add Current Raid**. Bob can only make it now and then, so you type his name into **Add Player** and leave him on Standby.
 
-> **[Screenshot Needed: `community-roster-add-player`]** — *The Manage DKP Roster tab in a Community Team with the Add Player pop-up open, showing name suggestions and the Add as active box, and a roster with both active and Standby players.*
+![The Add Player pop-up on the Manage DKP Roster tab](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/community-roster-add-player.png)
 
 ## Right-click actions
 
@@ -26,7 +26,7 @@ Right-click a player in the roster (or select several first):
 
 You can also hover a Standby player's row and click **Promote**. A removed player's balance and entry are archived, and adding them again brings them back.
 
-> **[Screenshot Needed: `community-roster-right-click`]** — *The right-click menu on a Community Team roster row showing Promote to active, Move to standby and Remove from roster.*
+![The right-click menu on a roster row, with Promote to active, Move to standby and Remove from roster under Manage Lists](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/community-roster-right-click.png)
 
 ## Standby in teams vs. in Guild Mode
 
@@ -61,7 +61,7 @@ If a player in your group who isn't listed sends `!bid`, officers running bids g
 - **Ignore** dismisses it.
 - With several unlisted bidders, **Review** lists them so you can handle each one.
 
-> **[Screenshot Needed: `community-unlisted-bidder`]** — *The prompt shown when someone who isn't on the roster bids with !bid, with the Add to Roster and Ignore buttons.*
+**What you'll see:** a small prompt pops up on your screen naming the player who sent `!bid`, with two buttons, **Add to Roster** and **Ignore**. Click **Add to Roster** if they're one of yours, then ask them to type `!bid` again. Click **Ignore** if it was a stray bidder you don't want on the team.
 
 ## Running a raid
 
@@ -85,7 +85,7 @@ Confirmation boxes name the team and say **(Community Team)**. Read them before 
 
 Prompts wait while you're in combat. Ones you don't answer move to a waiting list: a dot appears on the minimap button, and right-clicking it shows **Waiting for you**. Hit **Never** by mistake? Use **Undo**, or unblock the leader later on the **Options** tab.
 
-> **[Screenshot Needed: `community-raid-join-prompt`]** — *The raid join prompt for a Community Team showing the team name, leader and the Join, Not Now and Never choices.*
+**What you'll see:** when you land in a team's raid, a prompt appears with the team name and the leader's name, plus three buttons. **Join** puts you on the team. **Not Now** closes it and lets it ask again later. **Never** stops prompts from that leader until you unblock them.
 
 ## Guild chat is never used
 

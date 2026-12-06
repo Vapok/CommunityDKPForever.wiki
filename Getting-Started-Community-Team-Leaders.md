@@ -15,7 +15,7 @@ The next box shows your Team Code. Click **Manage Team** to carry on setting up.
 
 You can lead up to 5 teams and belong to up to 10.
 
-> **[Screenshot Needed: `community-create-team`]** — *The Create a Raid Team window filled in with a sample team name and note, showing the Settings template choice and the Create Team button.*
+![The Create a Raid Team window with a team name filled in, the Settings template dropdown and the Create Team button](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/community-create-team.png)
 
 ## Step 2: Pick your accent color
 
@@ -80,7 +80,7 @@ To change someone later, right-click them in the roster and choose **Promote to 
 
 Small icons mark who uses the addon and who only bids through chat, and standby players have a **Standby** tag.
 
-> **[Screenshot Needed: `community-roster-add-player`]** — *The Manage DKP Roster tab in a Community Team with the Add Player pop-up open, showing name suggestions and the Add as active box, and a roster with both active and Standby players.*
+![The Manage DKP Roster tab with the Add Player pop-up open, showing the Add as active box and the Add to Standby button](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/community-roster-add-player.png)
 
 ## Step 7: Run your first night
 

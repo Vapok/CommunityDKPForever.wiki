@@ -22,7 +22,7 @@ The colored dot in the team bar tells you how fresh your copy is. Hover it for d
 | **Behind** | Red | You're missing updates, so balances may be wrong |
 | **Offline** | Grey | No teammates heard. You're looking at saved data |
 
-> **[Screenshot Needed: `community-sync-indicator`]** — *The Community Team bar with the sync indicator and its tooltip visible.*
+![The sync indicator tooltip showing Offline: no teammates heard, showing your saved data](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/community-sync-indicator.png)
 
 ## Awarding when you're not up to date
 
@@ -64,7 +64,7 @@ Other officers can look, but only the Leader decides. Nothing in the list counts
 
 **Example:** you remove an officer on Monday. On Sunday night, before hearing about it, they had run a side group and awarded two items. If those changes are held, check with your raiders, approve the real awards and discard anything that shouldn't count.
 
-> **[Screenshot Needed: `community-held-changes-review`]** — *The review window listing held changes from a former officer, with the Approve and Discard buttons.*
+**What you'll see:** the review window is a list with one row per held change, so you can scan it like a short history. Along the bottom are the **Approve** and **Discard** buttons. Click a row, or several, to pick which changes the buttons apply to, or use the **All** versions to deal with the whole list at once.
 
 ## If something looks wrong
 

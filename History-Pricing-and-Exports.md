@@ -31,7 +31,7 @@ To undo an entry, an officer right-clicks it and chooses **Delete DKP Entry**. T
 
 **Example:** you paid the on-time bonus twice. Right-click one of the two entries, delete it, and the extra points come back off.
 
-> **[Screenshot Needed: `dkp-history-right-click-delete`]** — *The DKP History tab with the right-click menu open on an entry, showing Delete DKP Entry.*
+**How to find it:** open the **DKP History** tab, point at any entry row and right-click. A small menu opens with **Delete DKP Entry**. Click it, read the confirmation box, and confirm.
 
 ## Pricing
 
@@ -104,4 +104,4 @@ Type `/dkp export`. It exports what you're currently viewing, and for a Communit
 
 Large histories can freeze the screen for a few seconds, so don't export mid-pull. HTML history and loot exports are limited to the most recent 200 entries each.
 
-> **[Screenshot Needed: `export-window`]** — *The Export DKP window with a format selected, the three generate buttons and some sample output.*
+**What you'll see:** the **Export DKP** window has a format dropdown at the top, the three generate buttons under it, and a big text box below. Click a generate button and the text box fills with the output. Use **Select All** to highlight it, then copy.

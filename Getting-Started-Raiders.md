@@ -27,7 +27,7 @@ You can do this with or without a guild.
 
 If no officer answers, your request is kept for 7 days and retried when you log in. You can also join their raid.
 
-> **[Screenshot Needed: `community-join-by-code`]** — *The Join via Team Code window with a sample code pasted in and the contact name line showing.*
+![The Join via Team Code window with a team code pasted in](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/community-join-by-code.png)
 
 ### From a raid prompt
 
