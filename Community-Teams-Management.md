@@ -12,7 +12,7 @@ Open `/dkp`, click **Community Teams**, pick your team in the bar at the top, th
 | **Team Settings** | **DKP Modes** and **Allow !dkp for other players** |
 | **Team Lifecycle** | Rename, transfer or dissolve the team, or leave it |
 
-> **[Screenshot Needed: `community-manage-team`]** — *The Manage Team tab as Leader with at least one pending join request, showing the Join requests, Team Code, Team Officers and Team Settings cards.*
+![Manage Team tab for a Community Team leader showing Team Code, Team Officers, Team Settings, and Team Lifecycle](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/community-manage-team.png)
 
 ## Roles
 
@@ -100,7 +100,7 @@ On the **Options** tab, find the **Community Teams** card and choose an **Accent
 
 It applies to all your characters, changes right away and is never sent to teammates. Picking something close to gold makes teams harder to tell apart from Guild Mode.
 
-> **[Screenshot Needed: `community-accent-color`]** — *The Options tab with the Community Teams card, showing the accent color swatches with a non-default color selected.*
+![Options tab Community Teams card with the accent color swatches](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/community-accent-color.png)
 
 ## Join prompt settings
 

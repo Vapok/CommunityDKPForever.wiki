@@ -1,6 +1,6 @@
 This page is for Guild Masters and officers looking after a guild's DKP on the **Guild** tab. For first-time setup, start with [Getting Started: Guild Leaders](Getting-Started-Guild-Leaders).
 
-> **[Screenshot Needed: `guild-mode-top-tabs`]** — *The main window in Guild Mode with the Guild and Community Teams tabs at the top, the Team dropdown at the bottom and the status dot in the bottom-left corner.*
+![Main window in Guild Mode with the Guild and Community Teams tabs on top, and the status dot and Team dropdown along the bottom](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/guild-mode-top-tabs.png)
 
 ## Who can manage DKP
 
@@ -42,7 +42,7 @@ Open `/dkp modes`, make your changes and click **Broadcast Settings**. This send
 
 Broadcast again after changing the mode, prices or bonuses. Settings and DKP tables are shared separately, so this button doesn't send anyone's points.
 
-> **[Screenshot Needed: `dkp-modes-broadcast-settings`]** — *The bottom of the DKP Modes window showing the Broadcast Settings button.*
+![DKP Modes window showing the Broadcast Settings button at the bottom](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/dkp-modes-broadcast-settings.png)
 
 ## The sync dot
 

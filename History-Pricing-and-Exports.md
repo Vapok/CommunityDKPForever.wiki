@@ -58,7 +58,7 @@ The count goes up when an officer clicks **DE** in the bidding window. If **Decr
 
 In Guild Mode, see the bench by right-clicking the roster and choosing **Manage Standby List**, then **View Standby List**.
 
-> **[Screenshot Needed: `filters-tab-class-distribution`]** — *The Filters tab showing the class checkboxes, the group and online filters and the class distribution chart.*
+![Filters tab with class checkboxes, raid and online filters, and the class distribution chart](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/filters-tab-class-distribution.png)
 
 ### Changing the middle column
 

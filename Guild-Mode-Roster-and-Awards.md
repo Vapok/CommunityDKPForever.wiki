@@ -8,7 +8,7 @@ Go to **Manage DKP Roster**.
 - **By raid:** while grouped, click **Add Raid Members** to add anyone who isn't listed yet.
 - **By target:** target a player and click **Add Target**. They don't have to be in your guild, which is handy for a regular guest.
 
-> **[Screenshot Needed: `guild-manage-dkp-roster`]** — *The current Manage DKP Roster tab in Guild Mode as Guild Master, with the Guild and Community Teams tabs visible at the top and the add/remove, Whitelist Settings and Teams sections shown.*
+![Manage DKP Roster tab in Guild Mode with add and remove buttons, Whitelist Settings, and the Teams section](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/guild-manage-dkp-roster.png)
 
 ## Raid Timer
 

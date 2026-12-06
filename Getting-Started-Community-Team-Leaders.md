@@ -23,7 +23,7 @@ Open the **Options** tab, find the **Community Teams** card and choose an **Acce
 
 The color helps you tell at a glance that you're not in Guild Mode. It's your own display setting: it applies across your account and isn't sent to your teammates.
 
-> **[Screenshot Needed: `community-accent-color`]** — *The Options tab with the Community Teams card, showing the accent color swatches with a non-default color selected.*
+![Options tab Community Teams card with the accent color swatches](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/community-accent-color.png)
 
 ## Step 3: Set your DKP rules
 
@@ -47,7 +47,7 @@ The code isn't a password. When someone uses it, a **Join requests** card appear
 
 Raiders who have the addon are also asked about joining when they're in your raid.
 
-> **[Screenshot Needed: `community-manage-team`]** — *The Manage Team tab as Leader with at least one pending join request, showing the Join requests, Team Code, Team Officers and Team Settings cards.*
+![Manage Team tab for a Community Team leader showing Team Code, Team Officers, Team Settings, and Team Lifecycle](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/community-manage-team.png)
 
 ## Step 5: Appoint officers
 

@@ -38,7 +38,7 @@ The **Guild** tab is locked (hovering it says *"Join a guild to use Guild Mode"*
 
 If you join a guild later, the **Guild** tab unlocks without a reload.
 
-> **[Screenshot Needed: `unguilded-first-launch`]** — *The window on an unguilded character with no team: locked Guild tab, Community Teams tab selected, and the Create a Raid Team and Join via Team Code cards.*
+![First launch on an unguilded character with the Guild tab locked and cards to create a raid team or join with a Team Code](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/unguilded-first-launch.png)
 
 ## Switching between Guild and Community Teams
 

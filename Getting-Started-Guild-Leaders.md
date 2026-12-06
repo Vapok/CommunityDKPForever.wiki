@@ -46,7 +46,7 @@ To remove players, select them in the roster (Shift+Click for several) and click
 
 ![The roster management tab](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/Manage%20Roster%20Window.png)
 
-> **[Screenshot Needed: `guild-manage-dkp-roster`]** — *The current Manage DKP Roster tab in Guild Mode as Guild Master, with the Guild and Community Teams tabs visible at the top and the add/remove, Whitelist Settings and Teams sections shown.*
+![Manage DKP Roster tab in Guild Mode with add and remove buttons, Whitelist Settings, and the Teams section](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/guild-manage-dkp-roster.png)
 
 ## Step 5: Extra raid teams (optional)
 

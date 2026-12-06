@@ -1,6 +1,6 @@
 CommunityDKP Forever has four DKP systems. They differ in how an item gets its price and what happens to the points afterwards. You pick one with `/dkp modes`, on the **Modes** tab.
 
-> **[Screenshot Needed: `dkp-modes-window-modes-tab`]** — *The DKP Modes window on the Modes tab, with the DKP Modes dropdown open so all four modes are listed.*
+![DKP Modes window on the Modes tab with the dropdown open listing all four DKP modes](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/dkp-modes-window-modes-tab.png)
 
 ## Which mode should we choose?
 
@@ -30,7 +30,7 @@ Set the defaults on the **Options** tab of the main window, under **Default Mini
 - **Open:** tick **Broadcast Bids** on the **Options** tab of the DKP Modes window so raiders see all bids in their bid window. **Announce Highest Bid** also posts each new high bid to the raid, with **Include Bidder** if you want to say who.
 - **Sealed:** untick **Broadcast Bids** and **Announce Highest Bid**, leave **Decline Low Bids** off (its refusal tells the bidder the current high bid), and ask people to bid by whisper. A bid typed in raid chat is there for everyone to read.
 
-> **[Screenshot Needed: `dkp-modes-window-options-tab`]** — *The DKP Modes window on the Options tab showing Auto Award DKP, Include Standby, the announcement checkboxes, Standby Opt In, Broadcast Bids, Online Only and In Same Zone.*
+![DKP Modes window on the Options tab with auto award, bid announcement, standby, and eligibility checkboxes](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/dkp-modes-window-options-tab.png)
 
 ### What the winner pays
 

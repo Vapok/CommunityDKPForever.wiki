@@ -25,7 +25,7 @@ The main window has two tabs along the top: **Guild** and **Community Teams**. T
 
 **Short answer:** if everyone raiding is in your guild and your officers already handle loot, use **Guild**. If your group crosses guild lines, includes unguilded players, or you want to run your own DKP without being a guild officer, make a **Community Team**.
 
-> **[Screenshot Needed: `mode-tabs-guild-and-community`]** — *The top of the main window showing the Guild and Community Teams tabs, with a Community Team selected so the accent color and the bar with the team name are visible.*
+![Guild and Community Teams tabs at the top of the main window with a Community Team selected and its accent color bar shown](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/mode-tabs-guild-and-community.png)
 
 ## Where to start
 
