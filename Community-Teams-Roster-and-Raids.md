@@ -51,6 +51,8 @@ Small icons in the roster show who has the addon. Hover a player to see it in wo
 | **!bid only** | Bids by chat. This updates when that character shows up with the addon |
 | **Standby** tag | On the team's standby list |
 
+Team members who are grouped together also share their **Spec**, **Role** and addon **Version** with each other. You don't need to do anything, and the info stays after a reload or a roster update. The roster's **Rank** column shows Team Rank (**Leader**, **Officer** or **Member**). Hover it for the exact role, like **Co-Leader** or **Master Looter**. See [History, Pricing and Exports](History-Pricing-and-Exports) for switching the column.
+
 The **Filters** tab can narrow the roster to **Standby** or **!bid only** players.
 
 ## Someone off the roster bids
@@ -74,6 +76,10 @@ If a player in your group who isn't listed sends `!bid`, officers running bids g
 Have the Leader or a Co-Leader be raid leader with the timer running. Only the raid leader's addon pays out timer and boss kill DKP. For automatic boss DKP, tick **Auto Award DKP** on the **Options** tab of the DKP Modes window.
 
 Confirmation boxes name the team and say **(Community Team)**. Read them before you click Yes.
+
+### Dungeons and bosses are remembered
+
+When you kill a boss in a 5-man dungeon or raid you haven't visited before, the addon saves that instance and its bosses to your boss lists for good. This doesn't hand out boss DKP by itself. Boss awards still follow your normal raid settings. Regular mobs that aren't bosses stay in **Recent Kills**.
 
 ## Prompts raiders may see
 

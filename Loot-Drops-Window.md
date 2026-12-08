@@ -26,6 +26,10 @@ Once bidding starts on an item, its row shows a live countdown. An item that clo
 
 > **[Screenshot Needed: `loot-drops-officer-buttons`]** — *An officer's Loot Drops window with Open Bidding, Skip and DE on the rows, one row mid-countdown and one showing No bids.*
 
+### Who dropped it
+
+When the Master Looter loots a corpse, the window names the actual mob that dropped the items, not just a generic boss label. If you loot several corpses at once, you'll see the first name followed by how many others were looted with it, for example **Name (+2 more)**. The same name carries over to the Bidding window and to [Loot History](History-Pricing-and-Exports).
+
 ### The window closes itself
 
 When every item has been awarded, disenchanted or skipped, the window closes after 10 seconds. If it closes sooner than you'd like, or you missed it, you can reopen it (next section).
@@ -33,6 +37,10 @@ When every item has been awarded, disenchanted or skipped, the window closes aft
 ## For raiders
 
 You see the same list, with the same live countdowns. Only officers get the buttons. Your own bid window still opens the usual way when an auction starts.
+
+When you've bid on an item, the row also shows a short confirmation of your own bid, the same line you see in your bid window (see [Bidding and Loot](Bidding-and-Loot)). Officers see it too when they bid on an item themselves. It disappears if you cancel or pass, if your bid is removed, or when bidding closes.
+
+> **[Screenshot Needed: `loot-drops-bid-accepted`]** — *A Loot Drops row showing "Bid accepted: N DKP" under an item you've bid on.*
 
 Each player needs the addon on their own computer to get the window. Players without it can still follow along through the chat announcements below.
 

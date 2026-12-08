@@ -70,6 +70,10 @@ Starting bids puts a countdown bar on screen for the raid. If **Anti Snipe** is 
 
 Community Teams use the same bidding window. It shows which team the auction belongs to, so check that before you start. Who can run loot depends on team roles: the Leader, Co-Leaders and Master Looters. If someone in your group tries to bid and isn't on the roster, the window lets you know.
 
+In a team auction, the bidder lists in the Bidding and Submit Bid windows show each player's **Team Rank**: **Leader**, **Officer** or **Member**. Hover a rank to see the exact role, such as **Co-Leader** or **Master Looter**. Guild ranks aren't used there.
+
+When the Master Looter loots, the Bidding window shows the real name of the mob that dropped the item, with **(+N more)** if several corpses were looted together.
+
 ![The Bidding window during a Community Team auction, with the team name shown in the top corner](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/community-team-bidding-window.png)
 
 ## For raiders
@@ -90,6 +94,17 @@ It opens by itself when an officer starts an auction. If you untick **Auto Open 
 | **Pass** | Says you don't want it and closes the window |
 
 The number buttons only fill in the box. Nothing is sent until you click **Submit Bid**. In fixed-price and roll setups you won't be typing a bid amount.
+
+### Confirmation that your bid went through
+
+Once your bid is accepted, the window shows a line with your own bid only:
+
+- **Bid accepted: N DKP** for a bid.
+- **Roll accepted: N (lo-hi)** for a roll, with the range you rolled in.
+
+You only ever see your own. In sealed or blind auctions, other people's bids stay hidden, and so does the confirmation of anyone but you. It works the same in every bidding mode, and for an officer bidding on an item themselves. The line goes away when you **Cancel Bid**, **Pass**, get your bid removed, or when it says **Bidding closed**. The **Loot Drops** window shows the same line on the item's row.
+
+> **[Screenshot Needed: `submit-bid-accepted-line`]** — *The Submit Bid window after sending a bid, showing "Bid accepted: N DKP", and one after a roll showing "Roll accepted: N (lo-hi)".*
 
 ### Without the addon
 

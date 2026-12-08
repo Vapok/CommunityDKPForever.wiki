@@ -6,6 +6,8 @@ Every awarded item: who got it, what it cost, and the boss and zone.
 
 ![The loot history tab](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/Loot%20History%20Window.png)
 
+When the Master Looter handled the loot, the boss column shows the name of the mob that dropped the item, with **(+N more)** if several corpses were looted together.
+
 Use the filters at the top to narrow the list by player or item, or by zone and boss. **Deleted Entries** shows what has been removed, and **No Filter** brings everything back. **Shift+Click** links an item in chat and **Alt+Click** links the whole line. Hover an item to see its tooltip.
 
 ### Fixing a loot entry
@@ -63,6 +65,10 @@ In Guild Mode, see the bench by right-clicking the roster and choosing **Manage 
 ### Changing the middle column
 
 The dropdown in the middle column header switches between **Class**, **Spec**, **Rank**, **Role** and **Version** (the addon version each player has).
+
+In a Community Team, the **Rank** view shows each player's Team Rank (**Leader**, **Officer** or **Member**) instead of a guild rank. Hover it for the exact role, such as **Co-Leader** or **Master Looter**. **Spec**, **Role** and **Version** fill in by themselves for team members who are grouped together and running the addon. They're shared automatically and are still there after a reload or when the roster updates.
+
+> **[Screenshot Needed: `team-roster-rank-column`]** — *A Community Team roster with the middle column set to Rank, and the tooltip on a Co-Leader or Master Looter.*
 
 Hover a player to see more, including recent history and lifetime DKP earned and spent. **Tooltip History Count** on the **Options** tab sets how many recent entries are listed.
 
