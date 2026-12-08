@@ -55,6 +55,12 @@ The small dot in the bottom-left corner of the window tells you whether your cop
 
 If yours is red, get an up-to-date officer to broadcast to you **before** you change any DKP. Don't broadcast from an out-of-date copy. The addon blocks or warns about it, because it can wipe out newer data.
 
+## Automatic catch-up between guildmates
+
+You don't need a Discord bot or any outside server to stay current. If you were offline for a while, your Guild DKP history fills in from other guildmates who are online and running the addon. Nobody has to click anything.
+
+Officer changes to Looting Modes spread the same way, and it holds up when two officers edit at once. The manual broadcasts below are still there for setting up a new install or fixing a bad copy.
+
 ## Broadcasting DKP
 
 Officers can click the status dot to open the broadcast window.

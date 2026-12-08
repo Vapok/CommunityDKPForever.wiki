@@ -12,6 +12,8 @@
 
 - [DKP Modes Explained](DKP-Modes-Explained)
 - [Bidding and Loot](Bidding-and-Loot)
+- [Loot Drops Window](Loot-Drops-Window)
+- [Looting Modes and the Quick Menu](Looting-Modes-and-Quick-Menu)
 
 **Guild Mode**
 

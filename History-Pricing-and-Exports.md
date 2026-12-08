@@ -86,7 +86,7 @@ Click **Save Settings** after making changes. If a window ends up off screen, ty
 
 - **Click** to open or close the main window.
 - **Drag** to move the button.
-- **Right-click** when a dot is showing to see Community Team prompts waiting for you.
+- **Right-click** for the quick menu: **Open DKP Window**, **General Options**, **Looting Modes**, **Loot Drops**, and **Pending Invites** when a dot is showing. See [Looting Modes and the Quick Menu](Looting-Modes-and-Quick-Menu).
 
 ## Exporting your data
 

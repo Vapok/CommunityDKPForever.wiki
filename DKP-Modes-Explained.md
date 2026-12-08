@@ -1,4 +1,4 @@
-CommunityDKP Forever has four DKP systems. They differ in how an item gets its price and what happens to the points afterwards. You pick one with `/dkp modes`, on the **Modes** tab.
+CommunityDKP Forever has four DKP systems. They differ in how an item gets its price and what happens to the points afterwards. You pick one in **Looting Modes** (`/dkp modes` or `/dkp lootmodes`), on the **Modes** tab. Officer edits there wait behind **Save** and **Discard** buttons. See [Looting Modes and the Quick Menu](Looting-Modes-and-Quick-Menu).
 
 ![DKP Modes window on the Modes tab with the dropdown open listing all four DKP modes](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/dkp-modes-window-modes-tab.png)
 

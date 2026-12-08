@@ -35,4 +35,6 @@ The main window has two tabs along the top: **Guild** and **Community Teams**. T
 | Running your own group, PUG or alliance | [Getting Started: Community Team Leaders](Getting-Started-Community-Team-Leaders) |
 | A raider who wants to bid and check points | [Getting Started: Raiders](Getting-Started-Raiders) |
 
+Running loot? [Loot Drops Window](Loot-Drops-Window) and [Looting Modes and the Quick Menu](Looting-Modes-and-Quick-Menu) cover the boss drop window, the minimap menu and how rules get saved.
+
 You don't need the addon to take part in a raid that uses it. You can bid and check your DKP with chat commands. [Getting Started: Raiders](Getting-Started-Raiders) shows how.

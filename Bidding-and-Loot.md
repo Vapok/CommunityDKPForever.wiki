@@ -4,7 +4,9 @@ This page walks through running loot, from the drop to the award, and what raide
 
 ### Starting bids
 
-You have two quick ways to open the Officer Bidding Window for an item:
+After a boss kill, the **Loot Drops** window lists what dropped and has an **Open Bidding** button on each item. See [Loot Drops Window](Loot-Drops-Window).
+
+You have two other quick ways to open the Officer Bidding Window for an item:
 
 - Hover the item and press **Shift + Alt**. This doesn't work while your mouse is over your action bars.
 - Type `/dkp bid`, Shift+Click the item into the chat line and press Enter.
