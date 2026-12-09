@@ -4,7 +4,7 @@ This page walks through running loot, from the drop to the award, and what raide
 
 ### Starting bids
 
-After a boss kill, the **Loot Drops** window lists what dropped and has an **Open Bidding** button on each item. See [Loot Drops Window](Loot-Drops-Window).
+After a boss kill, the **Loot Drops** window lists what dropped and has an **Open Bidding** button on each item. It opens by itself only when the group uses Master Loot and you are the Master Looter. Any officer can still start bidding by hand with `/dkp bid` or Alt+Shift+Click. See [Loot Drops Window](Loot-Drops-Window).
 
 You have two other quick ways to open the Officer Bidding Window for an item:
 

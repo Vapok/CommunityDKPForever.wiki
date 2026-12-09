@@ -9,7 +9,7 @@ Quick reference for commands, a raid night checklist and answers to common quest
 | `/dkp` | Opens or closes the main window |
 | `/dkp ?` | Lists commands in chat |
 | `/dkp modes` | Opens Looting Modes (officers). `/dkp lootmodes` does the same |
-| `/dkp loot` | Reopens the last boss's Loot Drops window. `/dkp lootdrops` does the same |
+| `/dkp loot` | Reopens the last boss's Loot Drops window. `/dkp lootdrops` does the same. The window only opens on its own when you're the Master Looter in a Master Loot group, but this command works either way |
 | `/dkp settings` | Opens the addon in the game's **Options -> AddOns** menu (not in combat) |
 | `/dkp bid` | Raiders: opens your bid window. Officers: opens bidding |
 | `/dkp bid [item link]` | Officers: opens bidding with that item filled in |

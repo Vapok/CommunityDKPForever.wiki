@@ -1,8 +1,20 @@
 When a boss drops loot, CommunityDKP Forever opens a **Loot Drops** window on its own. It lists the items as clickable links, so the raid can see what dropped and the officer running loot can start bids from one place. This page covers what's in the window, how to bring it back, and the optional raid chat announcements.
 
+## Master Loot is required
+
+The window only opens by itself when the group's loot method is **Master Loot** and **you are the Master Looter**. The same goes for sharing the drops with the rest of the raid through the addon, and for the Raid/Party chat announcements (more on those below). If the group uses Group Loot, Need Before Greed, Free For All, or someone else is the Master Looter, none of that happens on your end.
+
+Nothing else is locked behind it. Any officer can still start an auction by hand:
+
+- `/dkp bid <item>`
+- **Alt+Shift+Click** on an item
+- **Open Bidding** from the Loot Drops window, once it's open
+
+And you can still bring the window up yourself with `/dkp loottest`, `/dkp loot`, or the minimap menu (see "Bringing the window back" below). Those work the same as before.
+
 ## What opens and when
 
-Kill a boss and the window appears with that boss's drops. You don't need to type anything.
+Kill a boss as the Master Looter and the window appears with that boss's drops. You don't need to type anything.
 
 - **It matches where you're raiding.** The window uses the Guild or Community Team colors, and a badge in the header says which one it belongs to.
 - **A Master Looter bar** shows who is handling loot.
@@ -42,7 +54,7 @@ When you've bid on an item, the row also shows a short confirmation of your own 
 
 > **[Screenshot Needed: `loot-drops-bid-accepted`]** — *A Loot Drops row showing "Bid accepted: N DKP" under an item you've bid on.*
 
-Each player needs the addon on their own computer to get the window. Players without it can still follow along through the chat announcements below.
+Each player needs the addon on their own computer to get the window, and the Master Looter needs the addon too, since that's who sends the drops out. Players without the addon can still follow along through the chat announcements below.
 
 ## Bringing the window back
 
@@ -56,6 +68,8 @@ You'll see the last boss's drops for the Guild or Community Team you're currentl
 ## Raid and party loot announcements
 
 Some raiders don't have the addon. To let them see what dropped, an officer can turn on **Raid/Party Loot Announcements** in **Looting Modes** (open it with `/dkp lootmodes`, `/dkp modes`, or from the minimap menu). The addon then posts the boss's drops to raid chat, or party chat in a party.
+
+- **Master Looter only.** The lines are posted only when the loot method is Master Loot and you're the Master Looter. If you're an officer but someone else holds Master Loot, nothing is posted from your side, so you won't get doubled lines.
 
 - **It's off by default.**
 - It's a shared rule. In Guild Mode it goes out with the rest of your Looting Modes, and a Community Team's rules are shared with the team. See [Looting Modes and the Quick Menu](Looting-Modes-and-Quick-Menu).
