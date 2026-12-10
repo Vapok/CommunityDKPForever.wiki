@@ -45,7 +45,7 @@ These work without the addon. Whisper the officer running loot unless noted.
 
 | Guild Mode | Community Teams |
 |---|---|
-| Check the status dot in the bottom-left of `/dkp`. Green is current, red is out of date | Select your team in the bar and check the sync indicator. **Confirmed** is what you want |
+| Check the status dot in the bottom-left of `/dkp`. Green is current, red is out of date | Select your team in the bar and check the sync indicator. **Up to date** is what you want |
 | If red, ask for a **Merge Last 2 Weeks** broadcast | If behind, group with the Leader or a Co-Leader and wait |
 | Pick the raid team in the **Team:** dropdown | Check **Join requests** on **Manage Team** |
 
@@ -129,7 +129,7 @@ Master Looters handle awards, bidding, the raid timer and item prices. Roster an
 
 ### My balance looks wrong in a Community Team.
 
-Check the sync indicator. If it says **Behind** or **Offline**, group with an officer and wait for **Confirmed**. If it's still wrong, look through DKP History and Loot History for a missing or duplicate entry. See [Community Teams Syncing](Community-Teams-Syncing).
+Check the sync indicator. If it says **Behind** or **No officer heard**, group with an officer, or press **Sync Now**, and wait for **Up to date**. If it's still wrong, look through DKP History and Loot History for a missing or duplicate entry. See [Community Teams Syncing](Community-Teams-Syncing).
 
 ### Did my standby players disappear after a boss?
 

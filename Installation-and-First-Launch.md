@@ -44,14 +44,15 @@ If you join a guild later, the **Guild** tab unlocks without a reload.
 
 Click the tabs at the top of the window. In Community Teams, a bar under the tabs shows which team you're looking at. Click the team name to switch teams, create a new one, or join one.
 
-The same bar shows how current your copy of the team is:
+The dot in the same bar shows how current your copy of the team is:
 
 | Status | Meaning |
 |---|---|
-| **Confirmed** | You have everything an officer has. |
-| **Behind** | You're missing some updates, so balances may be wrong. |
-| **Syncing** | Updates are still arriving. |
-| **Offline** | No teammates have been heard. You're seeing your saved data. |
+| **Up to date** | Your copy matches what an officer reported recently. |
+| **Syncing** | Team data is arriving now. |
+| **Behind** | An officer has updates you don't, so balances may be wrong. |
+| **Waiting for data** | You joined this team, and its roster and history haven't arrived yet. |
+| **No officer heard** / **No teammates heard** | No team message has come in lately. This doesn't mean players are offline, and you're seeing your saved data. |
 
 You can't switch modes or teams while an auction or raid timer is running. Finish it first.
 
