@@ -41,15 +41,39 @@ Standby players only earn timer and boss DKP when **Include Standby** is ticked.
 
 **Standby Opt In** (on the **Options** tab of `/dkp modes`) works in teams too. After each boss kill the standby list is **cleared**, which removes every Standby tag, and players have 2 minutes to whisper the raid leader `!standby`, or `!standby First Last` if they're on another character. If you use Standby to mean "not a regular", leave this option off.
 
-## Addon icons
+## Membership states
 
-Small icons in the roster show who has the addon. Hover a player to see it in words.
+Every row on the roster shows whether that player has joined the team. Everyone on the team sees the same states.
 
 | Marker | Meaning |
 |---|---|
-| **Addon: Yes** | Uses CommunityDKP Forever |
-| **!bid only** | Bids by chat. This updates when that character shows up with the addon |
+| **On team** | The player has joined, so the team is on their side too |
+| **Not joined yet** | The player is on the roster, but hasn't joined the team yet |
+| **!bid only** | Not joined, and no addon seen on that character yet. They bid by chat |
 | **Standby** tag | On the team's standby list |
+
+Hover a row to see its state in words. A player who has joined stays **On team** when they log off or you `/reload`. Players who had already synced team data before you updated count as **On team** straight away.
+
+## Inviting players to your team
+
+The Leader and Co-Leaders can invite roster players who haven't joined yet. Right-click a row marked **Not joined yet** or **!bid only**, or select several rows and right-click, then choose **Invite to team**. The option doesn't appear on rows already marked **On team**.
+
+To invite everyone who's still missing in one go, right-click a **Not joined yet** row and choose **Invite all not joined**. It skips **!bid only** players. Each click sends up to 40 invites, so click again if you have more.
+
+The player gets a prompt with the team name and the officer who sent it. Accepting joins them to the team, and their roster and DKP data follow. Clicking **Not Now** changes nothing, and the row stays **Not joined yet**.
+
+**Example:** two regulars keep losing the team code, so you add them with **Add Current Raid**. Right-click both rows, choose **Invite to team**, and they accept the prompt. Both rows turn to **On team**.
+
+### When the invite can't be delivered
+
+If the player is offline, doesn't answer, or doesn't run the addon, you'll see an **Invite not delivered** box.
+
+- The team code is in a box you can select and copy, for example to paste into Discord.
+- **Whisper invite** sends a short whisper to that player. It explains how to install or update CommunityDKP Forever from CurseForge, then whisper back, or join your raid and accept the Join prompt. The whisper doesn't contain the team code. Click it once per player. It's unavailable while they're offline.
+
+Players on an older version of the addon won't see the invite prompt at all, so use **Whisper invite** or have them join your raid and accept the Join prompt.
+
+**Known limitation:** a player who leaves a team still shows **On team**, because leaving happens on their side only. If someone has left, remove them from the roster to clear the marker.
 
 Team members who are grouped together also share their **Spec**, **Role** and addon **Version** with each other. You don't need to do anything, and the info stays after a reload or a roster update. The roster's **Rank** column shows Team Rank (**Leader**, **Officer** or **Member**). Hover it for the exact role, like **Co-Leader** or **Master Looter**. See [History, Pricing and Exports](History-Pricing-and-Exports) for switching the column.
 
