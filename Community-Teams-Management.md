@@ -9,10 +9,12 @@ Open `/dkp`, click **Community Teams**, pick your team in the bar at the top, th
 | **Join requests** | Approve or decline people asking to join |
 | **Team Code** | The code you share to invite players |
 | **Team Officers** | See who has a role. The Leader grants and revokes roles here |
-| **Team Settings** | **DKP Modes** and **Allow !dkp for other players** |
+| **Team Settings** | **Looting Modes** and **Allow !dkp for other players** |
 | **Team Lifecycle** | Rename, transfer or dissolve the team, or leave it |
 
 ![Manage Team tab for a Community Team leader showing Team Code, Team Officers, Team Settings, and Team Lifecycle](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/community-manage-team.png)
+
+The team's message of the day and Raiding Schedule are written on this same tab, in the Leader's and Co-Leaders' version of **Team Overview**. See [Team Overview and Raiding Schedules](Team-Overview-and-Raiding-Schedules).
 
 ## Roles
 
@@ -52,7 +54,7 @@ A player who is already on the roster is let in automatically when an officer is
 
 ## DKP Rules and Zero Sum Roll
 
-The Leader sets the team's DKP rules on **Manage Team**, then **DKP Rules**. If you pick **Zero Sum**, choose a Bid Method: **Minimum Bid**, **Static** or **Roll**. With **Roll**, raiders `/random`, the highest roll wins, and only the winner pays the item's flat price into the Zero Sum Bank. The Roll Settings (**Minimum Roll**, **Maximum Roll**, **Use Percentage for Rolls** and **Add to Max Roll**) are explained in [DKP Modes Explained](DKP-Modes-Explained). You can change the DKP mode or switch between teams and Guild Mode without a `/reload`.
+The Leader sets the team's DKP rules on **Manage Team**, then **DKP Rules**. If you pick **Zero Sum**, choose a Bid Method: **Minimum Bid**, **Static** or **Roll**. With **Roll**, raiders `/random`, the highest roll wins, and only the winner pays the item's flat price into the Zero Sum Bank. The Roll Settings (**Minimum Roll**, **Maximum Roll**, **Use Percentage for Rolls** and **Add to Max Roll**) are explained in [DKP Modes Explained](DKP-Modes-Explained). You can change the looting mode or switch between teams and Guild Mode without a `/reload`. The team's looting mode can also be one of the two Non-DKP modes, MS > OS +1 or Loot Council. See [Looting Modes Explained](DKP-Modes-Explained).
 
 ## Appointing and removing officers
 

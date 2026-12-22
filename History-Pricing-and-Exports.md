@@ -8,6 +8,8 @@ Every awarded item: who got it, what it cost, and the boss and zone.
 
 When the Master Looter handled the loot, the boss column shows the name of the mob that dropped the item, with **(+N more)** if several corpses were looted together.
 
+Under Loot Council, each entry also shows the award reason. The Disenchants tab counts disenchant awards, and the Roster's DKP column hides while Loot Council is on.
+
 Use the filters at the top to narrow the list by player or item, or by zone and boss. **Deleted Entries** shows what has been removed, and **No Filter** brings everything back. **Shift+Click** links an item in chat and **Alt+Click** links the whole line. Hover an item to see its tooltip.
 
 ### Fixing a loot entry
@@ -27,7 +29,7 @@ Every bonus, adjustment and decay.
 
 ![The DKP history tab](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/DKP%20History.png)
 
-Filter by player or by reason (including boss kill bonuses and other reasons), or pick **Deleted Entries** to see what's been removed.
+Filter by player or by reason (including boss kill bonuses and other reasons), or pick **Deleted Entries** to see what's been removed. DKP History is hidden while you're in MS > OS +1 or Loot Council, since those modes don't use DKP. Switching back brings it all back.
 
 To undo an entry, an officer right-clicks it and chooses **Delete DKP Entry**. The DKP is refunded or removed for every player on that entry. Read the confirmation: deleting a raid-wide bonus changes everyone who received it.
 
@@ -41,7 +43,7 @@ The **Pricing** tab lists saved item prices and how many times each item has bee
 
 ![The item price list](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/Price%20Listing.png)
 
-The count goes up when an officer clicks **DE** in the bidding window. If **Decrease Disenchant Value** is ticked on the **Options** tab, an item that has been disenchanted 3 times has its value halved on later disenchants, down to a minimum of 5 DKP. Setting custom prices is covered in [Bidding and Loot](Bidding-and-Loot).
+The count goes up when an officer clicks **DE** in the bidding window. If **Decrease Disenchant Value** is ticked on the **Options** tab, an item that has been disenchanted 3 times has its value halved on later disenchants, down to a minimum of 5 DKP. Setting custom prices is covered in [Bidding and Loot](Bidding-and-Loot). Under MS > OS +1 this tab is called **Disenchants**, and it has no DKP column.
 
 ## Filtering the roster
 
@@ -92,7 +94,7 @@ Click **Save Settings** after making changes. If a window ends up off screen, ty
 
 - **Click** to open or close the main window.
 - **Drag** to move the button.
-- **Right-click** for the quick menu: **Open DKP Window**, **General Options**, **Looting Modes**, **Loot Drops**, and **Pending Invites** when a dot is showing. See [Looting Modes and the Quick Menu](Looting-Modes-and-Quick-Menu).
+- **Right-click** for the quick menu: **Open DKP Window**, **General Options**, **Looting Modes**, **Loot Drops**, and **Pending Invites** when a dot is showing. It also brings back a bid or council window you closed, and **Zero Sum Bank** for officers in Zero Sum mode. See [Looting Modes and the Quick Menu](Looting-Modes-and-Quick-Menu).
 
 ## Exporting your data
 

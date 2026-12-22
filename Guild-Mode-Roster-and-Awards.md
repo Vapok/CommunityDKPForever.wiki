@@ -2,13 +2,13 @@ Day-to-day tools for guild officers: adding players, paying out DKP, standby, co
 
 ## Adding players
 
-Go to **Manage DKP Roster**.
+Go to **Manage Team Roster**.
 
 - **By guild rank:** pick a rank under **Select Rank**, then click **Add Guild Members**.
 - **By raid:** while grouped, click **Add Raid Members** to add anyone who isn't listed yet.
 - **By target:** target a player and click **Add Target**. They don't have to be in your guild, which is handy for a regular guest.
 
-![Manage DKP Roster tab in Guild Mode with add and remove buttons, Whitelist Settings, and the Teams section](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/guild-manage-dkp-roster.png)
+![Manage Team Roster tab in Guild Mode with add and remove buttons, Whitelist Settings, and the Teams section](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/guild-manage-dkp-roster.png)
 
 ## Raid Timer
 

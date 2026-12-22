@@ -68,6 +68,8 @@ Whisper the officer running the loot. The auction announcement tells you which o
 | `!bid 50` | Bid 50 DKP |
 | `!bid` | In fixed-price setups, say you want the item |
 | `!bid cancel` | Take your bid back (not for rolls) |
+| `!bid os 50` or `!bid 50 os` | Off Spec bid. A plain `!bid` counts as Main Spec |
+| `!lc bis` (or `major`, `minor`, `os`, `pass`) | Loot Council pick, with an optional short note after it |
 
 You'll normally get a whisper telling you whether your bid was accepted, and why if it wasn't. To pass, don't bid.
 
@@ -87,6 +89,15 @@ If you tie for the highest roll, your row turns gold in the bid window. The offi
 Roll auctions also run in Zero Sum. The highest roll wins, only the winner pays, and everyone else keeps their DKP.
 
 Bidding is paused during boss fights. Wait until the fight is over.
+
+## Non-DKP loot
+
+Some raids run a Non-DKP looting mode instead of DKP bids. Your DKP is safe either way.
+
+- **MS > OS +1:** Main Spec players roll `/roll 100`, and Off Spec players roll `/roll 99`. Main Spec always beats Off Spec. Among Main Spec rollers, the lowest +1 count wins, then the highest roll.
+- **Loot Council:** a response window asks you to pick BiS, Major, Minor, Off Spec or Pass. Your equipped gear for that slot goes with your pick. The council votes, and the Master Looter awards the item. No DKP is spent. Without the addon, whisper `!lc` with your pick, such as `!lc bis`.
+
+See [Looting Modes Explained](DKP-Modes-Explained) for the full rules.
 
 ## Going on standby
 

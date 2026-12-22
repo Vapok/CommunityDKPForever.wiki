@@ -14,7 +14,7 @@ If someone should or shouldn't have access, the first thing to check is their gu
 
 Use this if some ranks can edit officer notes but shouldn't touch DKP. If you're happy with all your officers, leave it empty. Only the Guild Master sets it up.
 
-1. On **Manage DKP Roster**, select the officers you trust.
+1. On **Manage Team Roster**, select the officers you trust.
 2. Under **Whitelist Settings**, click **Set Whitelist**.
 3. Click **Send Whitelist** while your officers are online.
 4. Click **View Whitelist** to select everyone on it and check your work.
@@ -27,7 +27,7 @@ An officer who hasn't received the list still has full officer rights in their a
 
 If you run more than one raid group, each can have its own DKP table. For example, a "Tuesday" team and a "Weekend" team, so points earned on one night can't be spent on the other.
 
-1. On **Manage DKP Roster**, find the **Teams** section.
+1. On **Manage Team Roster**, find the **Teams** section.
 2. Click **Add new team**.
 3. To rename a team, select it, type the new name and click **Rename team**.
 4. Use the **Team:** dropdown at the bottom of the window to switch, then add players to that team.
@@ -38,11 +38,11 @@ These are different from Community Teams, which are separate groups any player c
 
 ## Sharing your DKP rules
 
-Open `/dkp modes`, make your changes and click **Broadcast Settings**. This sends the DKP mode and rules, item values and bonus values (the ones on the **Options** tab) so everyone runs loot the same way.
+Open `/dkp modes`, make your changes and click **Broadcast Settings**. This sends the looting mode and rules, item values and bonus values (the ones on the **Options** tab) so everyone runs loot the same way.
 
-Click **Save Settings** first, then **Broadcast Settings**. Broadcast again after changing the mode, prices, bonuses, or any Roll or Zero Sum Roll setting, so officers and raiders stay in sync. Settings and DKP tables are shared separately, so this button doesn't send anyone's points.
+Click **Save Settings** first, then **Broadcast Settings**. Broadcast again after changing the looting mode, prices, bonuses, or any Roll or Zero Sum Roll setting, so officers and raiders stay in sync. Settings and DKP tables are shared separately, so this button doesn't send anyone's points.
 
-![DKP Modes window showing the Broadcast Settings button at the bottom](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/dkp-modes-broadcast-settings.png)
+![Looting Modes window showing the Broadcast Settings button at the bottom](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/dkp-modes-broadcast-settings.png)
 
 ## The sync dot
 

@@ -2,7 +2,7 @@ How to build a Community Team's roster and run its raids. Roles and who's allowe
 
 ## Adding players
 
-Go to **Manage DKP Roster** with your team selected. The Leader and Co-Leaders can make roster changes.
+Go to **Manage Team Roster** with your team selected. The Leader and Co-Leaders can make roster changes.
 
 | Button | Who it adds | Starts as |
 |---|---|---|
@@ -14,7 +14,7 @@ In the **Add Player** pop-up, the button reads **Add to Standby** or **Add**, de
 
 **Example:** eight regulars are in your raid, so you click **Add Current Raid**. Bob can only make it now and then, so you type his name into **Add Player** and leave him on Standby.
 
-![The Add Player pop-up on the Manage DKP Roster tab](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/community-roster-add-player.png)
+![The Add Player pop-up on the Manage Team Roster tab](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/community-roster-add-player.png)
 
 ## Right-click actions
 
@@ -39,7 +39,7 @@ You can also hover a Standby player's row and click **Promote**. A removed playe
 
 Standby players only earn timer and boss DKP when **Include Standby** is ticked. See [Guild Mode Roster and Awards](Guild-Mode-Roster-and-Awards) for the guild bench.
 
-**Standby Opt In** (on the **Options** tab of `/dkp modes`) works in teams too. After each boss kill the standby list is **cleared**, which removes every Standby tag, and players have 2 minutes to whisper the raid leader `!standby`, or `!standby First Last` if they're on another character. If you use Standby to mean "not a regular", leave this option off.
+**Standby Opt In** (on the **Options** tab of **Looting Modes**, opened with `/dkp modes`) works in teams too. After each boss kill the standby list is **cleared**, which removes every Standby tag, and players have 2 minutes to whisper the raid leader `!standby`, or `!standby First Last` if they're on another character. If you use Standby to mean "not a regular", leave this option off.
 
 ## Membership states
 
@@ -97,7 +97,7 @@ If a player in your group who isn't listed sends `!bid`, officers running bids g
 4. Run loot as described in [Bidding and Loot](Bidding-and-Loot).
 5. Click **End Raid** when you're finished.
 
-Have the Leader or a Co-Leader be raid leader with the timer running. Only the raid leader's addon pays out timer and boss kill DKP. For automatic boss DKP, tick **Auto Award DKP** on the **Options** tab of the DKP Modes window.
+Have the Leader or a Co-Leader be raid leader with the timer running. Only the raid leader's addon pays out timer and boss kill DKP. For automatic boss DKP, tick **Auto Award DKP** on the **Options** tab of the Looting Modes window.
 
 Confirmation boxes name the team and say **(Community Team)**. Read them before you click Yes.
 
@@ -123,4 +123,4 @@ Community Teams talk through **raid chat, raid warnings, party chat and whispers
 
 ## Zero Sum payouts
 
-In a raid, the bank is split among raid members on the roster. Outside a raid, a Community Team can still pay it out to its **active** players, plus Standby players if **Include Standby** is ticked. Details and an example are in [DKP Modes Explained](DKP-Modes-Explained).
+In a raid, the bank is split among raid members on the roster. Outside a raid, a Community Team can still pay it out to its **active** players, plus Standby players if **Include Standby** is ticked. Details and an example are in [Looting Modes Explained](DKP-Modes-Explained).

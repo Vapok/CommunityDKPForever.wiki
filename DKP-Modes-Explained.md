@@ -1,21 +1,29 @@
-CommunityDKP Forever has four DKP systems. They differ in how an item gets its price and what happens to the points afterwards. You pick one in **Looting Modes** (`/dkp modes` or `/dkp lootmodes`), on the **Modes** tab. Officer edits there wait behind **Save** and **Discard** buttons. See [Looting Modes and the Quick Menu](Looting-Modes-and-Quick-Menu).
+CommunityDKP Forever has **six looting modes**. Four are **DKP modes**, and two are **Non-DKP modes**. You pick one in **Looting Modes** (`/dkp modes` or `/dkp lootmodes`). Officer edits there wait behind **Save** and **Discard** buttons. See [Looting Modes and the Quick Menu](Looting-Modes-and-Quick-Menu).
 
-![DKP Modes window on the Modes tab with the dropdown open listing all four DKP modes](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/dkp-modes-window-modes-tab.png)
+**Switching modes never wipes your stored DKP.** Loot history and +1 counts stay put too. The Non-DKP modes simply hide the DKP tabs and controls until you switch back.
+
+> **[Screenshot Needed: `looting-modes-dropdown-six-modes`]** — *The Looting Modes mode dropdown open, showing the four DKP modes and the two Non-DKP modes (MS > OS +1 and Loot Council).*
 
 ## Which mode should we choose?
 
-| Mode | Good for | The catch |
-|---|---|---|
-| **Minimum Bid Values** | Groups that like the market to set prices | Bidding takes longer, and rich players can outbid everyone |
-| **Static Item Values** | Quick, predictable loot nights | Someone has to decide the prices |
-| **Roll Based Bidding** | Groups that want some luck, with DKP still counting | A new player can still beat a veteran on a lucky roll |
-| **Zero Sum** | Keeping the total amount of DKP from ballooning | A bit more bookkeeping, since you have to pay out the bank |
+| Mode | Type | Good for | The catch |
+|---|---|---|---|
+| **Minimum Bid Values** | DKP | Groups that like the market to set prices | Bidding takes longer, and rich players can outbid everyone |
+| **Static Item Values** | DKP | Quick, predictable loot nights | Someone has to decide the prices |
+| **Roll Based Bidding** | DKP | Groups that want some luck, with DKP still counting | A new player can still beat a veteran on a lucky roll |
+| **Zero Sum** | DKP | Keeping the total amount of DKP from ballooning | A bit more bookkeeping, since you have to pay out the bank |
+| **MS > OS +1** | Non-DKP | Raid-style loot where Main Spec comes first and the +1 count keeps it fair | Everyone needs v2.0.0, and the +1 counts only make sense for the same raid group |
+| **Loot Council** | Non-DKP | Gear-based loot where the council decides on upgrades | Someone has to run the council vote, and no DKP is spent |
 
-Zero Sum can also run with rolls, so you get the luck of Roll Based Bidding and the recycled points of Zero Sum together. See **Zero Sum with Roll** below.
-
-If you're unsure, **Minimum Bid Values** is the familiar choice. If your raids run short on time, try **Static Item Values**.
+If you're unsure, **Minimum Bid Values** is the familiar DKP choice. If you want to keep DKP out of loot entirely, try **MS > OS +1** or **Loot Council**.
 
 Whichever mode you use, the officer running loot picks the winner and can change the cost before awarding. [Bidding and Loot](Bidding-and-Loot) covers the windows and commands.
+
+---
+
+# Part 1: DKP modes (4)
+
+Minimum Bid Values, Static Item Values, Roll Based Bidding and Zero Sum all spend DKP.
 
 ## Minimum Bid Values
 
@@ -29,10 +37,10 @@ Set the defaults on the **Options** tab of the main window, under **Default Mini
 
 ### Open or sealed bidding
 
-- **Open:** tick **Broadcast Bids** on the **Options** tab of the DKP Modes window so raiders see all bids in their bid window. **Announce Highest Bid** also posts each new high bid to the raid, with **Include Bidder** if you want to say who.
+- **Open:** tick **Broadcast Bids** under **Looting Modes** so raiders see all bids in their bid window. **Announce Highest Bid** also posts each new high bid to the raid, with **Include Bidder** if you want to say who.
 - **Sealed:** untick **Broadcast Bids** and **Announce Highest Bid**, leave **Decline Low Bids** off (its refusal tells the bidder the current high bid), and ask people to bid by whisper. A bid typed in raid chat is there for everyone to read.
 
-![DKP Modes window on the Options tab with auto award, bid announcement, standby, and eligibility checkboxes](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/dkp-modes-window-options-tab.png)
+![Looting Modes window on the Options tab with auto award, bid announcement, standby, and eligibility checkboxes](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/dkp-modes-window-options-tab.png)
 
 ### What the winner pays
 
@@ -130,7 +138,7 @@ The **Zero Sum Bank** window opens beside the Officer Bidding Window. It shows t
 2. Tick **Include Standby** if standby players should get a share. This makes each share smaller.
 3. Click **Distribute DKP** and confirm. The bank empties.
 
-**Inflation**, on the **Modes** tab, adds a flat amount on top of every share. With a bank of 100, 20 players and an Inflation of 2, each gets 7. Leave it at 0 for a true zero sum.
+**Inflation**, under **Looting Modes**, adds a flat amount on top of every share. With a bank of 100, 20 players and an Inflation of 2, each gets 7. Leave it at 0 for a true zero sum.
 
 **What you'll see:** the top section holds the current **Balance** box, with the **Include Standby** checkbox right beside it, and the **Distribute DKP** button underneath. Below that is the **Loot Banked** list of items that were banked.
 
@@ -149,13 +157,94 @@ On a Community Team, let one officer pay out a given bank. Two officers paying o
 
 In a raid, the **Online Only** and **In Same Zone** options also limit who gets a share.
 
-## Other settings on the Modes tab
+---
+
+# Part 2: Non-DKP modes (2)
+
+MS > OS +1 and Loot Council don't spend DKP on loot. Your DKP stays put. The DKP tools step back while you use them, and switching back brings them all back.
+
+## MS > OS +1
+
+MS > OS +1 is for raid-style loot. Main Spec always beats Off Spec, and the lowest +1 count decides the rest.
+
+**How it works:**
+
+1. An item is up. Players who want it roll. Main Spec players roll `/roll 100`, and Off Spec players roll `/roll 99`. Players without the addon roll the same way.
+2. Main Spec always beats Off Spec, no matter the roll.
+3. Among the Main Spec rollers, the **lowest +1 count** wins. If two Main Spec players are tied on +1s, the **highest roll** wins.
+4. The winner gets an MS +1 added to their count.
+
+**Example:** Thrall has 0 MS +1s and rolls 61. Jaina has 2 MS +1s and rolls 98. Thrall wins. Jaina's higher roll doesn't matter, because Thrall has fewer +1s.
+
+**Track separate OS +1** is off by default. Turn it on under **Looting Modes** to count Off Spec wins as an OS +1 too. While it's off, Off Spec wins are free and don't add to anyone's count.
+
+**Adjust +1, Post +1s and Reset +1s:** under MS > OS +1, the **Adjust DKP** tab becomes **Adjust +1**. Use it to:
+
+- **Post +1s** to add or fix the +1 counts for a player.
+- **Reset +1s** to clear every MS and OS +1 for the team or guild you're viewing. Check the team name before you click it.
+
+**Disenchants:** the **Item Prices** tab becomes **Disenchants**. It shows the items that have been disenchanted, with no DKP column.
+
+**What hides:** **DKP History** hides, and the DKP award and cost cards in Options hide. DKP chat commands and boss kill awards pause. None of this changes your DKP, and switching back brings it all back.
+
+**Ties:** when two rollers tie for the top spot, their rows turn **gold** in the bidding windows and the auctioneer gets a chat notice. The addon doesn't pick for you. Re-roll between them or award the item yourself.
+
+**Good to know:**
+
+- Older versions don't show +1 badges, so keep your raid on v2.0.0.
+- Each Community Team and guild keeps its own +1 counts. Switching modes never wipes them.
+
+## Loot Council
+
+Loot Council is for gear-based loot. Raiders pick what they want, and a council votes. No DKP is spent.
+
+**How it works:**
+
+1. The item is up. Raiders pick one of five responses: **BiS**, **Major**, **Minor**, **Off Spec** or **Pass**.
+2. Your equipped items for that slot go with your pick, so the council can compare your gear.
+3. The council votes in the **Council Voting** window.
+4. The Master Looter awards the item to the winner.
+
+**Responding without the addon:** players can whisper `!lc` with their pick and a short note, for example `!lc bis` or `!lc os`. The valid picks are `bis`, `major`, `minor`, `os` and `pass`. A plain `!lc` with no pick gets a reply telling them what to type.
+
+**Choosing the council:** officers add council members in **Team Information** (Community Teams), or from the roster right-click menu with **Add to Loot Council**. **Remove from Loot Council** takes someone off the list.
+
+**Tiebreak roll:** if the council vote ends in a tie, you can turn on a tiebreak roll under the Loot Council settings. It's off by default. Pick one method:
+
+- **Auto roll:** the addon runs the roll for the tied players.
+- **Players /roll:** the tied players roll `/roll 100` themselves.
+
+The item owner can Roll, Re-roll or Clear a tiebreak.
+
+**What you'll see:**
+
+- Each candidate's **loot count for the last 30 days**, so the council can see who has had loot lately.
+- **Loot History** shows the award reason for each Loot Council item.
+- The Disenchants tab counts disenchant awards.
+- The DKP column on the roster hides while Loot Council is on.
+
+**Good to know:**
+
+- Everyone should be on v2.0.0 before you use Loot Council. Older builds can pause on council changes.
+- Loot Council doesn't touch your DKP. Your balances stay put, and switching back to a DKP mode brings the DKP column back.
+
+---
+
+# Switching modes
+
+You can switch looting modes at any time, between raids. What happens:
+
+- **DKP, Loot History and +1 counts stay put.**
+- The DKP tabs and controls hide under MS > OS +1 and Loot Council, and come back when you switch to a DKP mode.
+- You don't need to `/reload`. The bidding window updates by itself, and the same goes for switching between Guild Mode and Community Teams.
+- Finish any running auction or raid timer first.
+
+In Guild Mode, click **Save Settings**, then **Broadcast Settings** after you change any Roll or Zero Sum settings, so every officer and raider uses the same rules (see [Guild Mode Management](Guild-Mode-Management)).
+
+## Other settings in Looting Modes
 
 - **DKP Rounding:** how many decimal places DKP uses.
 - **MAX Bid button behavior:** what the **MAX** button fills in: your DKP, the item's maximum, or the smaller of the two.
 - **Anti Snipe:** adds this many seconds to the bid timer when a bid arrives in the last 10 seconds. 0 turns it off.
 - **Command Channels:** where `!bid` and `!dkp` are accepted. Replies are always whispers.
-
-You don't need to `/reload` after changing the mode. The bidding window updates by itself, and the same goes for switching between Guild Mode and Community Teams.
-
-In Guild Mode, click **Save Settings**, then **Broadcast Settings** after you change any Roll or Zero Sum settings, so every officer and raider uses the same rules (see [Guild Mode Management](Guild-Mode-Management)).
+- **Main Spec / Off Spec bids:** turns MS and OS bidding on or off for every looting mode.

@@ -6,9 +6,9 @@ If you want to run a group that isn't tied to your guild, see [Getting Started: 
 
 As Guild Master you always can. By default, so can anyone whose guild rank is allowed to edit officer notes. You can narrow that down with the whitelist in step 6.
 
-## Step 1: Choose a DKP mode
+## Step 1: Choose a looting mode
 
-Type `/dkp modes` and pick your mode on the **Modes** tab.
+Type `/dkp modes` and pick your looting mode. There are six: four DKP modes and two Non-DKP modes. The Non-DKP modes don't spend DKP on loot. See [Looting Modes Explained](DKP-Modes-Explained) for all six.
 
 | Mode | In short | Example |
 |---|---|---|
@@ -16,8 +16,10 @@ Type `/dkp modes` and pick your mode on the **Modes** tab.
 | **Static Item Values** | Every item has a set price. Players say they want it. | A ring costs 40. Three players type `!bid`, and you choose who gets it. |
 | **Roll Based Bidding** | Players `/random` in a range you set up, which can be tied to their DKP. | If you base the top of the range on DKP, a player with 300 rolls 1-300 and one with 100 rolls 1-100. |
 | **Zero Sum** | DKP spent on an item goes into a bank that you split among the raid. Items can use a fixed price, bids or rolls. | Someone pays 100 for a weapon, and that 100 is shared out afterwards. With the Roll bid method, the highest roll wins and only the winner pays. |
+| **MS > OS +1** (Non-DKP) | Main Spec always beats Off Spec. Among Main Spec rollers, the lowest +1 count wins. Your DKP stays put. | Two Main Spec players roll `/roll 100`. The one with fewer +1s wins. |
+| **Loot Council** (Non-DKP) | Raiders pick BiS, Major, Minor, Off Spec or Pass, and the council votes. No DKP is spent. | A raider picks BiS, the council sees their equipped gear, and the Master Looter awards the item. |
 
-On the same tab, **Command Channels** controls where chat commands are accepted (whisper, raid, guild). Look through the other rules too, then click **Save Settings**. You don't need a `/reload` after changing your mode.
+In **Looting Modes**, **Command Channels** controls where chat commands are accepted (whisper, raid, guild). Look through the other rules too, then click **Save Settings**. You don't need a `/reload` after changing your mode.
 
 ## Step 2: Set your default values
 
@@ -36,7 +38,7 @@ Open `/dkp modes` again and click **Broadcast Settings**. This sends your mode, 
 
 ## Step 4: Add your raiders
 
-Go to the **Manage DKP Roster** tab.
+Go to the **Manage Team Roster** tab.
 
 - **By guild rank:** choose a rank under **Select Rank**, then click **Add Guild Members**. For example, add everyone ranked "Raider" in one go, then repeat for "Trial".
 - **By raid:** while grouped, click **Add Raid Members** to add anyone in the group who isn't listed yet.
@@ -46,13 +48,13 @@ To remove players, select them in the roster (Shift+Click for several) and click
 
 ![The roster management tab](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/Manage%20Roster%20Window.png)
 
-![Manage DKP Roster tab in Guild Mode with add and remove buttons, Whitelist Settings, and the Teams section](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/guild-manage-dkp-roster.png)
+![Manage Team Roster tab in Guild Mode with add and remove buttons, Whitelist Settings, and the Teams section](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/guild-manage-dkp-roster.png)
 
 ## Step 5: Extra raid teams (optional)
 
 If your guild runs more than one raid group, each can have its own DKP table.
 
-1. On **Manage DKP Roster**, find the **Teams** section.
+1. On **Manage Team Roster**, find the **Teams** section.
 2. Click **Add new team**. To rename one, select it, type the new name and click **Rename team**.
 3. Use the **Team:** dropdown at the bottom of the window to choose whose table you're looking at, then add that team's players.
 

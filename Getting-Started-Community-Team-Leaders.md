@@ -29,7 +29,7 @@ The color helps you tell at a glance that you're not in Guild Mode. It's your ow
 
 Only the Leader can change these.
 
-1. On the **Manage Team** tab, in **Team Settings**, click **DKP Modes** (`/dkp modes` does the same). Choose your mode and rules, then close the window.
+1. On the **Manage Team** tab, in **Team Settings**, click **Looting Modes** (`/dkp modes` does the same). Choose one of the six looting modes and its rules, then close the window.
 2. Open the **Options** tab and fill in **Default DKP Award Values** and your minimum bids or item costs. Press **Enter** or **Tab** after typing in a box, then click **Save Settings**.
 
 Also in **Team Settings**, **Allow !dkp for other players** decides whether someone can look up another player's points. Players can always check their own.
@@ -64,7 +64,7 @@ The **Team Lifecycle** card has **Rename…**, **Transfer Leadership…** (to a 
 
 ## Step 6: Build your roster
 
-Go to the **Manage DKP Roster** tab.
+Go to the **Manage Team Roster** tab.
 
 | Button | What it does |
 |---|---|
@@ -80,7 +80,7 @@ To change someone later, right-click them in the roster and choose **Promote to 
 
 Small icons mark who uses the addon and who only bids through chat, and standby players have a **Standby** tag.
 
-![The Manage DKP Roster tab with the Add Player pop-up open, showing the Add as active box and the Add to Standby button](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/community-roster-add-player.png)
+![The Manage Team Roster tab with the Add Player pop-up open, showing the Add as active box and the Add to Standby button](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/community-roster-add-player.png)
 
 ## Step 7: Run your first night
 
@@ -90,7 +90,7 @@ Small icons mark who uses the addon and who only bids through chat, and standby 
 4. For loot, hover the item and press **Shift + Alt**, click **Start Bidding**, pick the winner and click **Award Item**. Players bid in their bid window, in raid chat or by whisper, depending on your **Command Channels**.
 5. At the end, click **End Raid**.
 
-For automatic boss kill DKP, tick **Auto Award DKP** on the **Options** tab of the **DKP Modes** window before the raid.
+For automatic boss kill DKP, tick **Auto Award DKP** on the **Options** tab of the **Looting Modes** window before the raid.
 
 Have the Leader or a Co-Leader be raid leader, with the Raid Timer running. Only the raid leader's addon pays out timer and boss kill DKP.
 
@@ -100,7 +100,7 @@ If someone in the group who isn't on the roster sends `!bid`, officers are asked
 
 ### Zero Sum teams
 
-Under **Manage Team**, then **DKP Rules**, Zero Sum has three Bid Methods: **Minimum Bid**, **Static** and **Roll**. With **Roll**, raiders `/random`, the highest roll wins, and only the winner pays the item's flat price into the bank. Roll Settings work the same as in Guild Mode (see [DKP Modes Explained](DKP-Modes-Explained)). Changing the DKP mode doesn't need a `/reload`.
+Under **Manage Team**, then **DKP Rules**, Zero Sum has three Bid Methods: **Minimum Bid**, **Static** and **Roll**. With **Roll**, raiders `/random`, the highest roll wins, and only the winner pays the item's flat price into the bank. Roll Settings work the same as in Guild Mode (see [Looting Modes Explained](DKP-Modes-Explained)). Changing the looting mode doesn't need a `/reload`.
 
 You can pay out the Zero Sum bank in a raid, and also when you aren't in one. Outside a raid it goes to your **active** roster. Tick **Include Standby** to include the bench. Have just one officer pay out a given bank.
 

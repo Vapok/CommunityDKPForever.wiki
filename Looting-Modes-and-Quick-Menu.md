@@ -10,13 +10,15 @@ Left-click the minimap button to open or close the main window, and drag it to m
 | **General Options** | Opens the Options tab |
 | **Looting Modes** | Opens the Looting Modes window (officers) |
 | **Loot Drops** | Reopens the last boss's drops. Greyed out with "No loot drops yet" until something drops. See [Loot Drops Window](Loot-Drops-Window) |
+| **Bid or Roll Window**, **Auction Window**, **Loot Response**, **Council Voting** | Brings back a bidding or council window you closed. The list depends on your looting mode. |
+| **Zero Sum Bank** | Officers in Zero Sum mode. Opens the bank on its own, even when nothing is up for bid or the bank is at 0 |
 | **Pending Invites** | Only appears when you have Community Team invites waiting. See [Getting Started: Raiders](Getting-Started-Raiders) |
 
-> **[Screenshot Needed: `minimap-quick-menu`]** — *The minimap right-click menu showing all five entries, with a pending invite dot on the button.*
+> **[Screenshot Needed: `minimap-quick-menu`]** — *The minimap right-click menu with the main entries, the reopen entries for a closed bid window, and a pending invite dot on the button.*
 
 ## Options: shared or only you?
 
-The **Options** tab now starts with a short **Shared rules vs Only-you** note. In plain terms:
+The **Options** tab starts with a short **Shared rules vs Only-you** note. In plain terms:
 
 - A setting with a **Shared with Guild** or **Shared with Team** badge is a rule the whole group uses. Changing it as an officer changes it for everyone.
 - A setting with no badge only affects your own screen, like window size or how loud the addon is.
@@ -32,13 +34,13 @@ A few more things you'll notice:
 
 ## Looting Modes
 
-**Looting Modes** is where officers choose the DKP system and its rules. It used to be called DKP Modes, and `/dkp modes` still opens it. [DKP Modes Explained](DKP-Modes-Explained) covers what each system does.
+**Looting Modes** is where officers choose the looting mode and its rules. There are six: four DKP modes and two Non-DKP modes (MS > OS +1 and Loot Council). It used to be called DKP Modes, and `/dkp modes` still opens it. [Looting Modes Explained](DKP-Modes-Explained) covers what each mode does.
 
 Open it with the minimap menu, the **Open Looting Modes** button, `/dkp lootmodes` or `/dkp modes`.
 
 ### The header strip
 
-The top of the window has a strip that shows the rules active right now, such as your DKP system and bid method. If you have changes you haven't saved, it shows a marker saying so. Click an item in the strip to jump to that setting.
+The top of the window has a strip that shows the rules active right now, such as your looting mode and bid method. If you have changes you haven't saved, it shows a marker saying so. Click an item in the strip to jump to that setting.
 
 > **[Screenshot Needed: `looting-modes-header-strip`]** — *The Looting Modes header strip with the current rules listed, once clean and once with the unsaved-changes marker.*
 

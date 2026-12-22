@@ -58,7 +58,7 @@ You can't switch modes or teams while an auction or raid timer is running. Finis
 
 ## Layout basics
 
-- The **DKP roster** is on the left, with a search box underneath.
+- The **Team Roster** is on the left, with a search box underneath.
 - The **icons down the right side** change what the right-hand panel shows. Hover one to see its name.
 - **Collapse** hides the right-hand panel. Click any side icon to bring it back.
 
@@ -68,7 +68,7 @@ Which icons you get depends on your role.
 |---|---|
 | **Filters** | Filter the roster by class, who's in your group, who's online, and so on. |
 | **Manage Team** | Community Teams only: Team Code, officers and team settings. |
-| **Manage DKP Roster** | Add and remove players. |
+| **Manage Team Roster** | Add and remove players. |
 | **Adjust DKP** | Awards, adjustments, decay and the Raid Timer. |
 | **Options** | Default values, window size and other settings. |
 | **Loot History** | Who got which item and what it cost. |

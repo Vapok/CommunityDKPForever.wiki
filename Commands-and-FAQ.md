@@ -11,7 +11,7 @@ Quick reference for commands, a raid night checklist and answers to common quest
 | `/dkp modes` | Opens Looting Modes (officers). `/dkp lootmodes` does the same |
 | `/dkp loot` | Reopens the last boss's Loot Drops window. `/dkp lootdrops` does the same. The window only opens on its own when you're the Master Looter in a Master Loot group, but this command works either way |
 | `/dkp settings` | Opens the addon in the game's **Options -> AddOns** menu (not in combat) |
-| `/dkp bid` | Raiders: opens your bid window. Officers: opens bidding |
+| `/dkp bid` | Opens the window that fits your looting mode: your bid or roll window, or the council flow in Loot Council. Officers: starts bidding there too. With nothing to bid on in Loot Council or MS > OS +1, you'll see "Nothing to bid on." |
 | `/dkp bid [item link]` | Officers: opens bidding with that item filled in |
 | `/dkp award [item link]` | Officers: awards an item without an auction |
 | `/dkp timer 120 Bio Break` | Shows a countdown bar to the raid (seconds, then a title) |
@@ -30,6 +30,8 @@ These work without the addon. Whisper the officer running loot unless noted.
 | `!bid 50` | Bid 50 DKP |
 | `!bid` | Fixed prices: say you want the item |
 | `!bid cancel` | Take your bid back (rolls can't be cancelled; in a roll auction you get a whisper saying so) |
+| `!bid os 50` or `!bid 50 os` | Main Spec / Off Spec bid. A plain `!bid` counts as Main Spec |
+| `!lc bis` (or `major`, `minor`, `os`, `pass`) | Loot Council pick, with an optional short note after it |
 | `!dkp` | Your DKP, plus your roll range in roll-based setups |
 | `!dkp First Last` | Another player's DKP (a Community Team can turn this off) |
 | `!standby` | Opt in to standby after a boss kill (2 minutes) |
@@ -85,6 +87,14 @@ More detail: [Guild Mode Roster and Awards](Guild-Mode-Roster-and-Awards) and [C
 
 ## FAQ
 
+### What's the difference between the DKP and Non-DKP looting modes?
+
+There are six looting modes. Four are DKP modes (Minimum Bid Values, Static Item Values, Roll Based Bidding and Zero Sum), and they spend DKP on loot. Two are Non-DKP modes: **MS > OS +1**, where Main Spec beats Off Spec and the lowest +1 count wins, and **Loot Council**, where raiders pick BiS, Major, Minor, Off Spec or Pass and the council votes. Neither Non-DKP mode spends DKP. See [Looting Modes Explained](DKP-Modes-Explained).
+
+### Will switching to MS > OS +1 or Loot Council wipe my DKP?
+
+No. Your DKP, loot history and +1 counts stay put. The DKP tabs and controls hide while you're in a Non-DKP mode, and they come back when you switch to a DKP mode.
+
 ### With Second Bidder, why did the winner pay 20 when they bid 21?
 
 That's how **Second Bidder** works. If Anna bids 20 and Ben bids 21, Ben has the top bid and pays Anna's 20. With only one bid, that bidder pays their own bid. **Second Bidder or Min** charges a lone bidder the item minimum instead. The officer can always change the cost before awarding. See [DKP Modes Explained](DKP-Modes-Explained).
@@ -101,9 +111,9 @@ Usually they aren't on the roster, bidding isn't running, the bid is too low or 
 
 On purpose. A team can include people from other guilds or none, and its loot isn't your guild's business. Everything goes to raid chat, raid warnings, party chat or whispers.
 
-### Do I need to /reload after changing the DKP mode?
+### Do I need to /reload after changing the looting mode?
 
-No. Changing the DKP mode, or switching between Guild Mode and Community Teams, updates the bidding window right away.
+No. Changing the looting mode, or switching between Guild Mode and Community Teams, updates the bidding window right away.
 
 ### How does Zero Sum with rolls work?
 

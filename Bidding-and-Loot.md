@@ -6,6 +6,8 @@ This page walks through running loot, from the drop to the award, and what raide
 
 After a boss kill, the **Loot Drops** window lists what dropped and has an **Open Bidding** button on each item. It opens by itself only when the group uses Master Loot and you are the Master Looter. Any officer can still start bidding by hand with `/dkp bid` or Alt+Shift+Click. See [Loot Drops Window](Loot-Drops-Window).
 
+`/dkp bid` opens the window that fits your current looting mode, and it still works after you've clicked **End Bidding**.
+
 You have two other quick ways to open the Officer Bidding Window for an item:
 
 - Hover the item and press **Shift + Alt**. This doesn't work while your mouse is over your action bars.
@@ -56,6 +58,8 @@ In the Officer Bidding Window, each row shows the player's **Player Roll** (the 
 - If a player whispers `!bid` during a roll auction, they get a reply telling them to use `/random <min> <max>` with their own range. `!bid cancel` gets a reply saying rolls can't be cancelled. Not rolling is passing.
 - When several players tie for the highest roll, their rows turn **gold** in both windows. You also get a chat line, visible only to you, naming the tied players. Re-roll between them or award the item yourself.
 
+In MS > OS +1, Main Spec players roll `/roll 100` and Off Spec players roll `/roll 99`. Main Spec always beats Off Spec, then the lowest +1 count wins, then the highest roll. Ties show in gold, the same as above.
+
 In Zero Sum Roll, the winner pays the item's flat price into the Zero Sum Bank and everyone else pays nothing. See [DKP Modes Explained](DKP-Modes-Explained) for the roll settings.
 
 ### Disenchanting
@@ -105,6 +109,20 @@ Once your bid is accepted, the window shows a line with your own bid only:
 You only ever see your own. In sealed or blind auctions, other people's bids stay hidden, and so does the confirmation of anyone but you. It works the same in every bidding mode, and for an officer bidding on an item themselves. The line goes away when you **Cancel Bid**, **Pass**, get your bid removed, or when it says **Bidding closed**. The **Loot Drops** window shows the same line on the item's row.
 
 > **[Screenshot Needed: `submit-bid-accepted-line`]** — *The Submit Bid window after sending a bid, showing "Bid accepted: N DKP", and one after a roll showing "Roll accepted: N (lo-hi)".*
+
+### Main Spec and Off Spec bids
+
+When bids are open, you can choose **MS** (Main Spec) or **OS** (Off Spec) with each bid. Main Spec always outranks Off Spec, no matter the amount or the roll.
+
+By whisper, use `!bid os 50` or `!bid 50 os`. A plain `!bid` counts as Main Spec. Your bid window shows MS or OS next to your bid. An officer can turn MS and OS bidding off under **Looting Modes**.
+
+### Loot Council
+
+In Loot Council, there are no bids. A **Loot Response** window opens for you and asks you to pick one (you can reopen it from the minimap menu):
+
+- **BiS**, **Major**, **Minor**, **Off Spec** or **Pass**.
+
+Your equipped items for that slot go with your pick, so the council can compare them. No DKP is spent. You can also answer by whisper with `!lc bis`, `!lc major`, `!lc minor`, `!lc os` or `!lc pass`, with a short note after it if you like. See [DKP Modes Explained](DKP-Modes-Explained) for how the council votes and the optional tiebreak roll work.
 
 ### Without the addon
 

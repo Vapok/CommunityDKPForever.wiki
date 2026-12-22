@@ -8,9 +8,9 @@
 - [Getting Started: Community Team Leaders](Getting-Started-Community-Team-Leaders)
 - [Getting Started: Raiders](Getting-Started-Raiders)
 
-**DKP Modes & Bidding**
+**Looting Modes & Bidding**
 
-- [DKP Modes Explained](DKP-Modes-Explained)
+- [Looting Modes Explained](DKP-Modes-Explained)
 - [Bidding and Loot](Bidding-and-Loot)
 - [Loot Drops Window](Loot-Drops-Window)
 - [Looting Modes and the Quick Menu](Looting-Modes-and-Quick-Menu)
@@ -25,6 +25,10 @@
 - [Community Teams Management](Community-Teams-Management)
 - [Community Teams Roster and Raids](Community-Teams-Roster-and-Raids)
 - [Community Teams Syncing](Community-Teams-Syncing)
+
+**Team Overview & Calendar**
+
+- [Team Overview and Raiding Schedules](Team-Overview-and-Raiding-Schedules)
 
 **Reference**
 

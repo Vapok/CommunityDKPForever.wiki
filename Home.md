@@ -1,5 +1,26 @@
-CommunityDKP Forever is a DKP addon for **World of Warcraft: Forever**. It keeps track of everyone's points, runs loot bids, records who got what, and hands out DKP for showing up and killing bosses.
-![The main window with the DKP roster and filters](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/Roster%20Window.png)
+CommunityDKP Forever is a loot and DKP addon for **World of Warcraft: Forever**. It runs bids, rolls and loot calls, keeps track of everyone's points, records who got what, and hands out DKP for showing up and killing bosses.
+
+![The main window with the team roster and filters](https://raw.githubusercontent.com/Vapok/CommunityDKPForever/main/Media/Roster%20Window.png)
+
+## Six looting modes: DKP and Non-DKP
+
+CommunityDKP Forever supports **both DKP and Non-DKP looting modes**, six in total. Pick the one that fits your raid in **Looting Modes**.
+
+- **4 DKP modes:** Minimum Bid Values, Static Item Values, Roll Based Bidding and Zero Sum.
+- **2 Non-DKP modes:** **MS > OS +1** and **Loot Council**.
+
+Switching modes never wipes your stored DKP. The Non-DKP modes hide the DKP tabs and controls until you switch back. [Looting Modes Explained](DKP-Modes-Explained) walks through all six.
+
+## What's new in 2.0.0
+
+- **Loot Council** and **MS > OS +1** join the four DKP modes.
+- **Main Spec / Off Spec bidding** works in every looting mode.
+- **Team Overview** on every team and guild: a message of the day, a weekly Raiding Schedule and the officer list. Schedules show as markers on the WoW Calendar. See [Team Overview and Raiding Schedules](Team-Overview-and-Raiding-Schedules).
+- **Team Roster** is the new name for the old DKP Roster.
+- **Reopen closed windows** from the minimap menu, and `/dkp bid` opens the right window for your looting mode.
+- **Faster, smoother addon.** Login, roster and history tabs, team switching and exports all run quicker.
+
+Versions 1.x and older don't sync with 2.0.0, so update everyone in your group together, officers first. The full history is in the [CHANGELOG](https://github.com/Vapok/CommunityDKPForever/blob/main/CHANGELOG.md).
 
 ## Two ways to use it
 
@@ -35,6 +56,6 @@ The main window has two tabs along the top: **Guild** and **Community Teams**. T
 | Running your own group, PUG or alliance | [Getting Started: Community Team Leaders](Getting-Started-Community-Team-Leaders) |
 | A raider who wants to bid and check points | [Getting Started: Raiders](Getting-Started-Raiders) |
 
-Running loot? [Loot Drops Window](Loot-Drops-Window) and [Looting Modes and the Quick Menu](Looting-Modes-and-Quick-Menu) cover the boss drop window, the minimap menu and how rules get saved.
+Running loot? [Loot Drops Window](Loot-Drops-Window) and [Looting Modes and the Quick Menu](Looting-Modes-and-Quick-Menu) cover the boss drop window, the minimap menu and how rules get saved. Planning raid nights? [Team Overview and Raiding Schedules](Team-Overview-and-Raiding-Schedules) covers team messages and the WoW Calendar markers.
 
 You don't need the addon to take part in a raid that uses it. You can bid and check your DKP with chat commands. [Getting Started: Raiders](Getting-Started-Raiders) shows how.

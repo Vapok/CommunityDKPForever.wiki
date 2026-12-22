@@ -34,6 +34,8 @@ Each item row has buttons for the officer running loot.
 
 **DE** works right away. You don't have to click **Open Bidding** or start a bid first. If bidding already ran and nobody bid, **DE** is still there.
 
+**Open Bidding** starts the item in whatever looting mode you're using. In a DKP mode that's the usual bid or roll window. In MS > OS +1 it's the MS and OS rolls, and in Loot Council it's the council's response and vote. See [Looting Modes Explained](DKP-Modes-Explained).
+
 Once bidding starts on an item, its row shows a live countdown. An item that closed with no bids shows **No bids**, and you can disenchant or skip it from there. The usual rules still apply: nothing can be started or awarded during a boss fight. See [Bidding and Loot](Bidding-and-Loot) for how bidding and awards work.
 
 > **[Screenshot Needed: `loot-drops-officer-buttons`]** — *An officer's Loot Drops window with Open Bidding, Skip and DE on the rows, one row mid-countdown and one showing No bids.*
