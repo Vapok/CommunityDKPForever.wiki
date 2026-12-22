@@ -207,12 +207,12 @@ Loot Council is for gear-based loot. Raiders pick what they want, and a council 
 
 **Responding without the addon:** players can whisper `!lc` with their pick and a short note, for example `!lc bis` or `!lc os`. The valid picks are `bis`, `major`, `minor`, `os` and `pass`. A plain `!lc` with no pick gets a reply telling them what to type.
 
-**Choosing the council:** officers add council members in **Team Information** (Community Teams), or from the roster right-click menu with **Add to Loot Council**. **Remove from Loot Council** takes someone off the list.
+**Choosing the council:** officers add council members from the **Loot Council** card in **Team Information** (under Officers in Community Teams, under Raiding Schedule in Guild Mode), or from the roster right-click menu with **Add to Loot Council**. This works the same in Guild Mode and Community Teams. **Remove from Loot Council** takes someone off the list.
 
 **Tiebreak roll:** if the council vote ends in a tie, you can turn on a tiebreak roll under the Loot Council settings. It's off by default. Pick one method:
 
-- **Auto roll:** the addon runs the roll for the tied players.
-- **Players /roll:** the tied players roll `/roll 100` themselves.
+- **Auto roll:** the Master Looter's client rolls `1-100` for each tied candidate and posts the results to raid chat.
+- **Players /roll:** the tied players roll `/roll 100`, and the addon takes each player's first roll.
 
 The item owner can Roll, Re-roll or Clear a tiebreak.
 
